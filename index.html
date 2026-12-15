@@ -199,6 +199,7 @@ section.tech ul.list li:nth-child(even):before{background:var(--l);color:var(--n
 .stop .ltag{margin-top:8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--l);opacity:.8}
 .stop b{font-size:clamp(14px,1.35vw,19px);line-height:1.25;font-weight:800;opacity:.7;transition:opacity .3s}
 .stop.on b,.stop:hover b{opacity:1}
+.stop .lsub{font-size:clamp(12px,1.1vw,14px);line-height:1.3;font-weight:600;opacity:.75}
 .detail{background:rgba(237,206,252,.12);border:1.5px solid rgba(237,206,252,.3);border-radius:26px;padding:clamp(20px,2.4vw,32px);min-height:140px;display:flex;flex-direction:column;gap:14px;justify-content:center;position:relative}
 .detail p{font-size:clamp(18px,2vw,26px);line-height:1.4;font-weight:600;color:#fff}
 .dhint{position:absolute;right:20px;bottom:12px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.5}
@@ -287,6 +288,7 @@ section.tech ul.list li:nth-child(even):before{background:var(--l);color:var(--n
 .inl:hover{color:var(--l)}
 .bday{position:relative;overflow:visible;cursor:pointer}
 .bday .confetti{left:50%;top:30%;z-index:5}
+#thanksH{position:relative;overflow:visible;cursor:default}
 .confetti{position:absolute;left:50%;top:40%;width:10px;height:6px;border-radius:2px;z-index:3;pointer-events:none}
 @media (prefers-reduced-motion:reduce){.n-gift .tile:not(.opened) .bow{animation:none}}
 .cta{display:inline-block;background:var(--l);color:var(--n);font-weight:800;font-size:clamp(18px,2vw,26px);padding:16px 36px;border-radius:60px;text-decoration:none;align-self:flex-start}
@@ -624,7 +626,7 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
       <button type="button" class="stop rv" style="--i:4" data-i="1"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.3c3 0 6 1.4 6 5"/></svg></span><span class="ltag">March</span><b>Mentorship 2027</b></button>
       <button type="button" class="stop rv" style="--i:5" data-i="2"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/><path d="M12 3v4M16 10l4-1M14.5 15l2.5 4M9.5 15L7 19M8 10L4 9"/></svg></span><span class="ltag">Countdown</span><b>World Cup 100-day countdown</b></button>
       <button type="button" class="stop rv" style="--i:6" data-i="3"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></span><span class="ltag">Sponsorship</span><b>WIT 2027 sponsorship scoping</b></button>
-      <button type="button" class="stop rv" style="--i:7" data-i="4"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 13v-2M11 13V8M14 13v-3"/></svg></span><span class="ltag">Q1 to mid-year</span><b>Lovelace report in practice</b></button>
+      <button type="button" class="stop rv" style="--i:7" data-i="4"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 13v-2M11 13V8M14 13v-3"/></svg></span><span class="ltag" aria-hidden="true" style="visibility:hidden">.</span><b>Ada Lovelace Report</b><span class="lsub">Q1 to mid-year report in practice</span></button>
       </div>
     </div>
     <div class="detail rv" style="--i:8"><p id="detP"></p><div class="lchips" id="detC"></div></div>
@@ -632,12 +634,12 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
 </section>
 
 <!-- 12 thanks -->
-<section class="p" data-name="Thank you">
+<section class="p" id="thanks" data-name="Thank you">
   <div class="orb" data-s=".06" style="width:min(60vw,700px);aspect-ratio:1;background:var(--n);right:-20vw;bottom:-24vw"></div>
   <div class="orb" data-s="-.04" style="width:min(26vw,300px);aspect-ratio:1;background:var(--l);left:-6vw;top:-6vw"></div>
   <div class="inner">
     <img class="logo rv" src="assets/logo-pill.png" alt="With Women">
-    <h1 class="rv" style="--i:1">Thank you for a brilliant 2026</h1>
+    <h1 class="rv" id="thanksH" style="--i:1">Thank you for a brilliant 2026</h1>
     <p class="lead rv" style="--i:2">Join the conversation on Slack</p>
     <a class="cta rv zoom" style="--i:3" href="https://starling.enterprise.slack.com/archives/C0558MW3H1R" target="_blank" rel="noopener">#with-women &rarr;</a>
   </div>
@@ -664,6 +666,7 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
     if(e.isIntersecting){
       e.target.classList.add('in');
       if(e.target.id==='awards'&&!e.target.dataset.shone&&!reduceM){e.target.dataset.shone=1;setTimeout(function(){e.target.classList.add('shine');setTimeout(function(){e.target.classList.remove('shine')},2900)},3600)}
+      if(e.target.id==='thanks'&&!e.target.dataset.party&&!reduceM){e.target.dataset.party=1;setTimeout(function(){titleParty(document.getElementById('thanksH'))},900)}
       if(e.target.id==='nest'&&!e.target.dataset.party&&!reduceM){e.target.dataset.party=1;setTimeout(function(){party(document.getElementById('bday'))},1450)}
       e.target.querySelectorAll('[data-count]').forEach(function(c){var t=c.closest('.tile'),n4=document.getElementById('nums');if(t&&n4.classList.contains('n-gift')&&!t.classList.contains('opened'))return;if(!c.dataset.done){c.dataset.done=1;count(c)}});
       var i=secs.indexOf(e.target);da.forEach(function(d,j){d.classList.toggle('on',j===i)});
@@ -698,6 +701,17 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
     function go(){var n=Date.now();if(n-last<2500)return;last=n;party(b)}
     b.addEventListener('mouseenter',go);b.addEventListener('click',go);
     var o=party;party=function(t){last=Date.now();o(t)};})();
+  function titleParty(h){
+    if(!h||!h.animate||reduceM)return;
+    var cols=['#FFFFFF','#EDCEFC','#192852','#FFFFFF','#EDCEFC'];
+    for(var i=0;i<70;i++){var c=document.createElement('span');c.className='confetti';
+      var w=6+Math.random()*9;c.style.width=w+'px';c.style.height=w*(Math.random()<.5?1:.55)+'px';c.style.borderRadius=Math.random()<.35?'50%':'2px';
+      c.style.background=cols[i%cols.length];c.style.left=(4+Math.random()*92)+'%';c.style.top=(10+Math.random()*50)+'%';h.appendChild(c);
+      var x=(Math.random()-.5)*160,y=-(60+Math.random()*190);
+      var an=c.animate([{transform:'translate(0,0) rotate(0)',opacity:1,offset:0},{transform:'translate('+x+'px,'+y+'px) rotate('+Math.random()*360+'deg)',opacity:1,offset:.4},{transform:'translate('+x*1.3+'px,'+(y+330)+'px) rotate('+(Math.random()*900-450)+'deg)',opacity:0,offset:1}],{duration:1800+Math.random()*1000,easing:'cubic-bezier(.2,.6,.3,1)'});
+      an.onfinish=(function(el){return function(){el.remove()}})(c)}
+  }
+  (function(){var h=document.getElementById('thanksH'),last=0;if(!h)return;h.addEventListener('mouseenter',function(){var n=Date.now();if(n-last<2500)return;last=n;titleParty(h)})})();
   function openGift(t){
     if(t.classList.contains('opened'))return;
     t.classList.add('opened');burst(t);

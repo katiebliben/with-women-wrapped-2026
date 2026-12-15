@@ -19,11 +19,13 @@ section{min-height:100vh;min-height:100svh;scroll-snap-align:start;position:rela
 .kicker{font-size:clamp(13px,1.4vw,17px);font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--p)}
 .n .kicker,.p .kicker{color:var(--l)}
 h1{font-size:clamp(52px,10vw,132px);line-height:.95;font-weight:900;letter-spacing:-.035em}
+h1.cover-h{font-size:clamp(48px,7vw,100px)}
 h2{font-size:clamp(34px,5.4vw,72px);line-height:1.02;font-weight:900;letter-spacing:-.03em}
 .lead{font-size:clamp(18px,2.2vw,28px);line-height:1.35;font-weight:500;max-width:46ch}
 .big{font-size:clamp(88px,19vw,260px);line-height:.85;font-weight:900;letter-spacing:-.05em}
 .grid>*{min-width:0}
 .grid{display:grid;gap:clamp(14px,2vw,24px)}
+.inner>.grid{margin-top:clamp(10px,2.5vh,30px)}
 .g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
 .g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
 .card{border-radius:28px;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:10px}
@@ -32,6 +34,13 @@ h2{font-size:clamp(34px,5.4vw,72px);line-height:1.02;font-weight:900;letter-spac
 .card small{font-size:14px;font-weight:500;opacity:.85}
 .on-w{background:var(--w);color:var(--n)}.on-l{background:var(--l);color:var(--n)}.on-p{background:var(--p);color:var(--w)}.on-n{background:var(--n);color:var(--w)}
 .on-p b.t,.on-n b.t{color:var(--l)}
+.card.read p{font-weight:400;line-height:1.7}
+.card.read strong{font-weight:800}
+.card.read p.gap{margin-top:1.1em}
+.card.read strong.hl{color:var(--p)}
+.card.read .role{display:block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--p);margin:18px 0 2px}
+.card.read .role:first-of-type{margin-top:4px}
+.card.read .intro{display:block;font-weight:500;opacity:.85}
 .num{font-size:clamp(48px,6vw,84px);font-weight:900;letter-spacing:-.04em;line-height:1}
 .tile{border-radius:28px;padding:clamp(22px,2.4vw,32px);min-height:190px;display:flex;flex-direction:column;justify-content:center;gap:8px}
 .tile .num{color:var(--p)}.tile.on-p .num,.tile.on-n .num{color:var(--w)}.tile.on-n .num{color:var(--l)}
@@ -54,14 +63,23 @@ ul.list li:before{content:"";position:absolute;left:0;top:.2em;width:24px;height
 .dots a{width:10px;height:10px;border-radius:50%;background:var(--l);opacity:.45;border:2px solid var(--n);transition:.3s}
 .dots a.on{opacity:1;background:var(--p);transform:scale(1.5)}
 .bar-top{position:fixed;left:0;top:0;height:5px;background:var(--p);width:0;z-index:11}
-.hint{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--l);animation:bob 2s ease-in-out infinite}
+.hint{display:inline-block;align-self:flex-start;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--l);text-decoration:none;animation:bob 2s ease-in-out infinite}
+.hint:hover,.hint:focus-visible{color:var(--w);outline:none;animation-play-state:paused}
+.titlewrap{position:relative}
+.badges{position:absolute;right:3vw;top:50%;transform:translateY(-50%);width:min(34vw,500px,49vh);display:flex;flex-direction:column}
+.badge{position:relative;width:62%;aspect-ratio:1}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 14px 26px rgba(0,0,0,.28))}
+.badge img{position:absolute;left:-18%;top:-18%;width:136%;height:136%;max-width:none;animation:spin 48s linear infinite;pointer-events:none}
+.b1{align-self:flex-start}.b2{align-self:flex-end;margin-top:-6%}.b3{align-self:flex-start;margin-top:-6%}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:900px){.titlewrap{display:contents}.badges{order:10;position:static;transform:none;width:100%;max-width:460px;display:flex;flex-direction:row;gap:14px}.badge{flex:1;width:auto}.b2,.b3{margin-top:0;align-self:auto}}
 @keyframes bob{50%{transform:translateY(8px)}}
 a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
 /* reveal */
 .rv{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*110ms)}
-.rv.zoom{transform:scale(.82)}.rv.wipe{transform:scaleX(0);opacity:1;transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*140ms)}
+.rv.zoom{transform:scale(.82)}.badge.rv{transform:scale(.6) rotate(-12deg)}.in .badge.rv,.static .badge.rv{transform:none}.rv.wipe{transform:scaleX(0);opacity:1;transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*140ms)}
 .in .rv,.static .rv{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv,.rv.wipe{opacity:1;transform:none;transition:none}.hint{animation:none}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.rv,.rv.wipe{opacity:1;transform:none;transition:none}.hint,.badge img{animation:none}html{scroll-behavior:auto}}
 @media (max-width:700px){.dots{display:none}}
 </style>
 </head>
@@ -71,26 +89,34 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
 
 <!-- 1 cover -->
 <section class="n" data-name="Cover">
-  <div class="orb" data-s=".06" style="width:min(70vw,760px);aspect-ratio:1;background:var(--p);right:-18vw;top:-14vw"></div>
-  <div class="orb" data-s="-.04" style="width:min(40vw,420px);aspect-ratio:1;background:var(--l);right:-8vw;bottom:-10vw"></div>
+  <div class="orb cov1" data-s=".06" style="width:min(70vw,760px);aspect-ratio:1;background:var(--p);right:-18vw;top:-14vw"></div>
+  <div class="orb cov2" data-s="-.04" style="width:min(40vw,420px);aspect-ratio:1;background:var(--l);right:-8vw;bottom:-10vw"></div>
   <div class="inner">
     <img class="logo rv" src="assets/logo-pill.png" alt="With Women">
     <div class="kicker rv" style="--i:1;margin-top:6vh">The year in review</div>
-    <h1 class="rv" style="--i:2">With-Women<br><span style="color:var(--l)">2026</span> Wrapped</h1>
+    <div class="titlewrap">
+      <h1 class="rv cover-h" style="--i:2">With-Women<br><span style="color:var(--l)">2026</span> Wrapped</h1>
+
+      <div class="badges">
+        <div class="badge b1 rv zoom" style="--i:3" role="img" aria-label="Drive gender equality across the bank"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="99" fill="#FFFFFF" stroke="#000000" stroke-width="1"/><circle cx="100" cy="100" r="74" fill="#A26BFA"/><g stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"><line x1="82" y1="88" x2="118" y2="88"/><line x1="82" y1="114" x2="118" y2="114"/></g></svg><img src="assets/ring-equality.png" alt=""></div>
+        <div class="badge b2 rv zoom" style="--i:4" role="img" aria-label="Improve the working lives of women at Starling"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="99" fill="#FFFFFF" stroke="#000000" stroke-width="1"/><circle cx="100" cy="100" r="74" fill="#A26BFA"/><g fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><polyline points="76,98 100,74 124,98"/><polyline points="82,126 100,108 118,126"/></g></svg><img src="assets/ring-handup.png" alt=""></div>
+        <div class="badge b3 rv zoom" style="--i:5" role="img" aria-label="Empower women to bring their whole selves to work"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="99" fill="#FFFFFF" stroke="#000000" stroke-width="1"/><circle cx="100" cy="100" r="74" fill="#A26BFA"/><path fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linejoin="round" d="M100 130 L74 102 C64 90 70 74 84 74 C92 74 97 79 100 85 C103 79 108 74 116 74 C130 74 136 90 126 102 Z"/></svg><img src="assets/ring-heart.png" alt=""></div>
+      </div>
+    </div>
     <p class="lead rv" style="--i:3">A year of firsts, and our biggest yet.</p>
-    <div class="hint rv" style="--i:4">Scroll to unwrap &darr;</div>
+    <a class="hint rv" style="--i:4" href="#s2">Scroll to unwrap &darr;</a>
   </div>
 </section>
 
 <!-- 2 growing the circle -->
-<section class="l" data-name="Growing the circle">
+<section class="l" id="s2" data-name="Turning Up the Volume">
   <div class="inner">
-    <div class="kicker rv">Growing the circle</div>
-    <h2 class="rv" style="--i:1">New voices. New city. Bigger stage.</h2>
+    <div class="kicker rv">New voices. New city. Bigger stage.</div>
+    <h2 class="rv" style="--i:1">Turning Up the Volume</h2>
     <div class="grid g3">
-      <div class="card on-w rv" style="--i:2"><b class="t">Leadership</b><p>Joining Nike Shoge: Executive Sponsor Monica Risam (General Counsel), plus new Co-Chairs Millie Norton &amp; Pierre-Antoine Duprat.</p></div>
-      <div class="card on-w rv" style="--i:3"><b class="t">Going international</b><p>First international branch launched in Sydney, Australia, led by Millie Norton and Bernadette (CCBO), bringing 35 staff into the community.</p></div>
-      <div class="card on-p rv" style="--i:4"><b class="t">Senior representation</b><div class="num" data-count="47" data-suffix="%">47%</div><p>senior female leadership at Starling Bank, held strong.</p></div>
+      <div class="card read on-w rv" style="--i:2"><p><span class="intro">Joining <strong>Nike Shoge</strong> in this adventure:</span><span class="role">New Executive Sponsor</span><strong>Monica Risam</strong> (General Counsel)<span class="role">New Co-Chairs</span><strong>Millie Norton</strong> &amp; <strong>Pierre-Antoine Duprat</strong></p></div>
+      <div class="card read on-w rv" style="--i:3"><b class="t">Going international</b><p>Launched our first international branch in <strong>Sydney, Australia</strong>.</p><p class="gap">Led by <strong>Millie Norton</strong> and <strong>Bernadette</strong> (CCBO), bringing together <strong class="hl">35 staff members</strong> into the community.</p></div>
+      <div class="card read on-p rv" style="--i:4"><b class="t">Senior representation</b><div class="num" data-count="47" data-suffix="%" data-dur="3200">47%</div><p>Supported Starling Bank in maintaining a strong <strong>senior female leadership</strong> representation.</p></div>
     </div>
   </div>
 </section>
@@ -261,7 +287,7 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
   var da=[].slice.call(dots.children);
   // count-up
   function count(el){
-    var to=+el.dataset.count,suf=el.dataset.suffix||'',comma=el.dataset.comma,t0=null,dur=1400;
+    var to=+el.dataset.count,suf=el.dataset.suffix||'',comma=el.dataset.comma,t0=null,dur=+el.dataset.dur||1400;
     if(window.matchMedia("(prefers-reduced-motion:reduce)").matches||document.body.classList.contains("static"))return;
     function f(ts){t0=t0||ts;var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3),v=Math.round(to*e);el.textContent=(comma?v.toLocaleString('en-GB'):v)+suf;if(p<1)requestAnimationFrame(f)}
     requestAnimationFrame(f);

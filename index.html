@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>With-Women 2026 Wrapped</title>
+<meta name="description" content="The With-Women network's year in review: a year of firsts, and our biggest yet.">
+<link rel="icon" href="assets/logo-icon.png">
+<style>
+:root{--p:#A035D3;--n:#192852;--l:#EDCEFC;--w:#FFFFFF;--k:#000000}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth}
+body{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--n);background:var(--n);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+section{min-height:100vh;min-height:100svh;scroll-snap-align:start;position:relative;overflow:hidden;display:flex;align-items:center;padding:clamp(72px,10vh,120px) clamp(24px,6vw,96px)}
+.inner{position:relative;z-index:1;width:100%;max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(20px,3vh,36px)}
+.n{background:var(--n);color:var(--w)}.p{background:var(--p);color:var(--w)}.l{background:var(--l);color:var(--n)}.w{background:var(--w);color:var(--n)}
+.orb{position:absolute;border-radius:50%;z-index:0;will-change:transform}
+.kicker{font-size:clamp(13px,1.4vw,17px);font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--p)}
+.n .kicker,.p .kicker{color:var(--l)}
+h1{font-size:clamp(52px,10vw,132px);line-height:.95;font-weight:900;letter-spacing:-.035em}
+h2{font-size:clamp(34px,5.4vw,72px);line-height:1.02;font-weight:900;letter-spacing:-.03em}
+.lead{font-size:clamp(18px,2.2vw,28px);line-height:1.35;font-weight:500;max-width:46ch}
+.big{font-size:clamp(88px,19vw,260px);line-height:.85;font-weight:900;letter-spacing:-.05em}
+.grid>*{min-width:0}
+.grid{display:grid;gap:clamp(14px,2vw,24px)}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.card{border-radius:28px;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:10px}
+.card b.t{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--p)}
+.card p{font-size:clamp(16px,1.6vw,20px);line-height:1.4;font-weight:600}
+.card small{font-size:14px;font-weight:500;opacity:.85}
+.on-w{background:var(--w);color:var(--n)}.on-l{background:var(--l);color:var(--n)}.on-p{background:var(--p);color:var(--w)}.on-n{background:var(--n);color:var(--w)}
+.on-p b.t,.on-n b.t{color:var(--l)}
+.num{font-size:clamp(48px,6vw,84px);font-weight:900;letter-spacing:-.04em;line-height:1}
+.tile{border-radius:28px;padding:clamp(22px,2.4vw,32px);min-height:190px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.tile .num{color:var(--p)}.tile.on-p .num,.tile.on-n .num{color:var(--w)}.tile.on-n .num{color:var(--l)}
+.tile>span{font-size:15px;line-height:1.35;font-weight:600}
+.cta{display:inline-block;background:var(--l);color:var(--n);font-weight:800;font-size:clamp(18px,2vw,26px);padding:16px 36px;border-radius:60px;text-decoration:none;align-self:flex-start}
+.l .cta,.w .cta{background:var(--p);color:var(--w)}
+.bars{display:flex;flex-direction:column;gap:14px}
+.bar{height:64px;border-radius:32px;display:flex;align-items:center;padding:0 28px;font-weight:800;font-size:clamp(14px,1.6vw,19px);transform-origin:left;white-space:nowrap}
+.split{display:flex;height:96px;border-radius:48px;overflow:hidden;font-weight:900;font-size:clamp(16px,2.2vw,28px)}
+.split div{display:flex;align-items:center;justify-content:center;transform-origin:left}
+ul.list{list-style:none;display:grid;gap:16px}
+ul.list li{position:relative;padding-left:46px;font-size:clamp(16px,1.7vw,21px);line-height:1.4;font-weight:600}
+ul.list li:before{content:"";position:absolute;left:0;top:.2em;width:24px;height:24px;border-radius:50%;background:var(--p)}
+.n ul.list li:before,.p ul.list li:before{background:var(--l)}
+.chips{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.chip{background:var(--w);color:var(--n);border-radius:40px;padding:14px 30px;font-weight:800;font-size:clamp(16px,1.8vw,22px)}
+.chip em{font-style:normal;color:var(--p);font-weight:700}
+.logo{height:clamp(44px,6vw,72px);align-self:flex-start}
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:10}
+.dots a{width:10px;height:10px;border-radius:50%;background:var(--l);opacity:.45;border:2px solid var(--n);transition:.3s}
+.dots a.on{opacity:1;background:var(--p);transform:scale(1.5)}
+.bar-top{position:fixed;left:0;top:0;height:5px;background:var(--p);width:0;z-index:11}
+.hint{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--l);animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
+/* reveal */
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*110ms)}
+.rv.zoom{transform:scale(.82)}.rv.wipe{transform:scaleX(0);opacity:1;transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*140ms)}
+.in .rv,.static .rv{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv,.rv.wipe{opacity:1;transform:none;transition:none}.hint{animation:none}html{scroll-behavior:auto}}
+@media (max-width:700px){.dots{display:none}}
+</style>
+</head>
+<body>
+<div class="bar-top" id="prog"></div>
+<nav class="dots" id="dots" aria-label="Sections"></nav>
+
+<!-- 1 cover -->
+<section class="n" data-name="Cover">
+  <div class="orb" data-s=".06" style="width:min(70vw,760px);aspect-ratio:1;background:var(--p);right:-18vw;top:-14vw"></div>
+  <div class="orb" data-s="-.04" style="width:min(40vw,420px);aspect-ratio:1;background:var(--l);right:-8vw;bottom:-10vw"></div>
+  <div class="inner">
+    <img class="logo rv" src="assets/logo-pill.png" alt="With Women">
+    <div class="kicker rv" style="--i:1;margin-top:6vh">The year in review</div>
+    <h1 class="rv" style="--i:2">With-Women<br><span style="color:var(--l)">2026</span> Wrapped</h1>
+    <p class="lead rv" style="--i:3">A year of firsts, and our biggest yet.</p>
+    <div class="hint rv" style="--i:4">Scroll to unwrap &darr;</div>
+  </div>
+</section>
+
+<!-- 2 growing the circle -->
+<section class="l" data-name="Growing the circle">
+  <div class="inner">
+    <div class="kicker rv">Growing the circle</div>
+    <h2 class="rv" style="--i:1">New voices. New city. Bigger stage.</h2>
+    <div class="grid g3">
+      <div class="card on-w rv" style="--i:2"><b class="t">Leadership</b><p>Joining Nike Shoge: Executive Sponsor Monica Risam (General Counsel), plus new Co-Chairs Millie Norton &amp; Pierre-Antoine Duprat.</p></div>
+      <div class="card on-w rv" style="--i:3"><b class="t">Going international</b><p>First international branch launched in Sydney, Australia, led by Millie Norton and Bernadette (CCBO), bringing 35 staff into the community.</p></div>
+      <div class="card on-p rv" style="--i:4"><b class="t">Senior representation</b><div class="num" data-count="47" data-suffix="%">47%</div><p>senior female leadership at Starling Bank, held strong.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 members -->
+<section class="p" data-name="Members">
+  <div class="orb" data-s=".05" style="width:min(60vw,620px);aspect-ratio:1;background:var(--n);left:-18vw;bottom:-22vw"></div>
+  <div class="orb" data-s="-.05" style="width:min(36vw,420px);aspect-ratio:1;background:var(--l);right:-8vw;bottom:8vh"></div>
+  <div class="inner">
+    <div class="kicker rv">2026 stats that hit different</div>
+    <div class="big rv zoom" style="--i:1"><span data-count="1000" data-suffix="+" data-comma="1">1,000+</span></div>
+    <h2 class="rv" style="--i:2">active members across Starling Group</h2>
+    <p class="lead rv" style="--i:3">That's 30% of the company, and we're not done yet.</p>
+    <div class="card on-w rv" style="--i:4;max-width:560px"><b class="t">Call to action</b><p>Invite your colleagues to join the conversation in Slack: <span style="color:var(--p)">#with-women</span></p></div>
+  </div>
+</section>
+
+<!-- 4 numbers -->
+<section class="n" data-name="The numbers">
+  <div class="inner">
+    <div class="kicker rv">The numbers</div>
+    <h2 class="rv" style="--i:1">By the numbers</h2>
+    <div class="grid g3">
+      <div class="tile on-p rv zoom" style="--i:2"><div class="num">~<span data-count="500">500</span></div><span>applicants for Mentorship Programme 2026, across Starling Group (incl. Engine and Fleet Mortgages)</span></div>
+      <div class="tile on-l rv zoom" style="--i:3"><div class="num" data-count="106">106</div><span>nominations to the inaugural With Women Awards</span></div>
+      <div class="tile on-w rv zoom" style="--i:4"><div class="num"><span data-count="124">124</span>+</div><span>colleagues supported Starling Nest in its 1st year</span></div>
+      <div class="tile on-l rv zoom" style="--i:5"><div class="num" data-count="21">21</div><span>Unsung Women nominations for the Women in Tech Spotlight Series</span></div>
+      <div class="tile on-p rv zoom" style="--i:6"><div class="num" data-count="318">318</div><span>colleagues kept up to date on women's news through The NeWWs</span></div>
+      <div class="tile on-w rv zoom" style="--i:7"><div class="num"><span data-count="30">30</span>+</div><span>readers joined the 'The Women' book club</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5 awards -->
+<section class="l" data-name="Awards">
+  <div class="orb" data-s=".05" style="width:min(44vw,480px);aspect-ratio:1;background:var(--p);right:-12vw;top:-12vw"></div>
+  <div class="inner">
+    <div class="kicker rv">First ever Group-wide</div>
+    <h2 class="rv" style="--i:1">With Women Awards</h2>
+    <p class="lead rv" style="--i:2">Conceptualised, launched and delivered by Millie Norton, Nike Shoge and Pierre-Antoine Duprat. Judged against rigorous rubrics.</p>
+    <div class="bars">
+      <div class="bar rv wipe" style="--i:3;background:var(--n);color:var(--w);width:100%">106 nominations from 106 colleagues</div>
+      <div class="bar rv wipe" style="--i:4;background:var(--p);color:var(--w);width:78%">12 cross-departmental judges</div>
+      <div class="bar rv wipe" style="--i:5;background:var(--w);color:var(--n);width:58%">25 shortlisted</div>
+      <div class="bar rv wipe" style="--i:6;background:var(--n);color:var(--l);width:40%">5 winners</div>
+    </div>
+    <a class="cta rv" style="--i:7" href="https://starlingbank.atlassian.net/wiki/spaces/ICC/blog/2668101809/With+Women+Awards+last+night+s+winners" target="_blank" rel="noopener">See the full results &rarr;</a>
+  </div>
+</section>
+
+<!-- 6 initiatives -->
+<section class="w" data-name="New initiatives">
+  <div class="inner">
+    <div class="kicker rv">New initiatives, on-repeat</div>
+    <h2 class="rv" style="--i:1">Fresh tracks this year</h2>
+    <div class="grid g3">
+      <div class="card on-l rv" style="--i:2"><b class="t">Wellness &amp; Health Podcast</b><small>Led by Medina Ford</small><p>Podcasts and live sessions on PCOS, menopause, perimenopause, HRT and mental health awareness.</p></div>
+      <div class="card on-p rv" style="--i:3"><b class="t">Starling Nest</b><small>Family &amp; Caring Network, led by Kari Harding</small><p>1st birthday, 124+ members. New hubs on IVF, infertility, baby &amp; child loss, childless not by choice and returner toolkits, plus manager checklists with the People Team.</p></div>
+      <div class="card on-n rv" style="--i:4"><b class="t">The NeWWs</b><small>Led by Sophie Bolland, Louise Nunan &amp; Ewa Pecherzewska</small><p>11 editions and 700 views, from IWD to Neurodiversity in Women, AI and Women's Health, with Women in Tech and United Abilities.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 techno club -->
+<section class="n" data-name="The Techno Club">
+  <div class="orb" data-s=".06" style="width:min(40vw,440px);aspect-ratio:1;background:var(--p);right:-10vw;top:-10vw"></div>
+  <div class="inner">
+    <div class="kicker rv">The Techno Club</div>
+    <h2 class="rv" style="--i:1">Women in Tech, turned up</h2>
+    <ul class="list" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+      <li class="rv" style="--i:2">New Confluence space: <a class="link" href="https://starlingbank.atlassian.net/wiki/spaces/WIT/overview" target="_blank" rel="noopener">Women in Tech | Starling Group</a></li>
+      <li class="rv" style="--i:3">Responsible AI group launched in #tech-sustainable-ai-use</li>
+      <li class="rv" style="--i:4">Data Talks: 25+ technical speaker sessions across the data pipeline</li>
+      <li class="rv" style="--i:5">#no-silly-questions went bank-wide: engineering, security, risk and WPT</li>
+      <li class="rv" style="--i:6">WiT demos, Data Donut Time and coffee drop-ins in the London office</li>
+      <li class="rv" style="--i:7">WIT Social on 19 Nov and the HuddleHive WIT Hackathon</li>
+      <li class="rv" style="--i:8">Primary school coding workshops with FutureCodeHers, plus STEM volunteering at the Science Museum</li>
+      <li class="rv" style="--i:9">WIT Book Club: 20 copies of 404: Women Not Found, sessions October to December</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 8 pay -->
+<section class="l" data-name="Pay transparency">
+  <div class="inner">
+    <div class="kicker rv">Pay transparency</div>
+    <h2 class="rv" style="--i:1">Closing the gap</h2>
+    <p class="lead rv" style="--i:2">Share of the highest-paying roles</p>
+    <div class="split">
+      <div class="rv wipe" style="--i:3;width:32.5%;background:var(--p);color:var(--w)">32.5% women</div>
+      <div class="rv wipe" style="--i:4;width:67.5%;background:var(--n);color:var(--w)">67.5% men</div>
+    </div>
+    <div class="grid g2">
+      <div class="card on-p rv" style="--i:5"><b class="t">Tech leadership</b><div class="num">50/50</div><p>gender split</p></div>
+      <p class="lead rv" style="--i:6;max-width:none">Starling is ahead of industry peers on closing the gender pay gap. Next up: granular pay data by level and department, and targeted mentoring for mid-level women moving into senior roles.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9 spotlight -->
+<section class="p" data-name="Spotlight">
+  <div class="orb" data-s=".05" style="width:min(50vw,560px);aspect-ratio:1;background:var(--l);right:-14vw;bottom:-14vw"></div>
+  <div class="inner">
+    <div class="kicker rv">Year 2 Spotlight Series</div>
+    <h2 class="rv" style="--i:1">Meet the trailblazers</h2>
+    <p class="lead rv" style="--i:2">Launched on Ada Lovelace Day (13 Oct) after 21 nominations.</p>
+    <div class="chips">
+      <div class="chip rv" style="--i:3">Kirsten Barker <em>&middot; Analytics Engineer</em></div>
+      <div class="chip rv" style="--i:4">Kari Harding <em>&middot; Technical Risk &amp; Control Manager</em></div>
+      <div class="chip rv" style="--i:5">Issy Szemeti</div>
+      <div class="chip rv" style="--i:6">Chloe Jordan</div>
+      <div class="chip rv" style="--i:7">Anuradha Hall</div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 recognition -->
+<section class="n" data-name="Recognition">
+  <div class="orb" data-s="-.05" style="width:min(46vw,520px);aspect-ratio:1;background:var(--p);left:-14vw;top:-16vw"></div>
+  <div class="inner">
+    <div class="kicker rv">External recognition</div>
+    <h2 class="rv" style="--i:1">Main stage moments</h2>
+    <div class="grid g2">
+      <div class="card on-l rv" style="--i:2"><b class="t">Winner</b><p>TechWomen100 Awards 2026: Company Award for Best Employee Network.</p></div>
+      <div class="card on-p rv" style="--i:3"><b class="t">Finalist</b><p>European Diversity Awards 2026: Outstanding Women's Network.</p></div>
+      <div class="card on-w rv" style="--i:4"><b class="t">Fireside chat</b><p>Board Chair Colin Bell hosted Monica Risam for an all-bank talk on active allyship and network investment.</p></div>
+      <div class="card on-w rv" style="--i:5"><b class="t">Always-open collabs</b><p>#embrace Black History Month interviews and #mental-health-positive Movember podcasts.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 2027 -->
+<section class="w" data-name="2027">
+  <div class="orb" data-s=".05" style="width:min(40vw,440px);aspect-ratio:1;background:var(--l);right:-10vw;top:-10vw"></div>
+  <div class="inner">
+    <div class="kicker rv">Looking ahead</div>
+    <h1 class="rv zoom" style="--i:1;color:var(--p)">2027</h1>
+    <ul class="list">
+      <li class="rv" style="--i:2"><b>International Women's Month (March):</b> a month-long IWD under the theme "Progress Parity: How Much Longer?"</li>
+      <li class="rv" style="--i:3"><b>Mentorship 2027:</b> back in March, so complete your current programme by then</li>
+      <li class="rv" style="--i:4"><b>World Cup 100-day countdown:</b> football parity campaigns and IWD technical hackathons</li>
+      <li class="rv" style="--i:5"><b>WIT 2027 sponsorship scoping:</b> Codebar, Coding Black Females, She Bytes Back, Empower Women in Tech, Women in Data, Next Tech Girls, FutureCodeHers</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 12 thanks -->
+<section class="p" data-name="Thank you">
+  <div class="orb" data-s=".06" style="width:min(60vw,700px);aspect-ratio:1;background:var(--n);right:-20vw;bottom:-24vw"></div>
+  <div class="orb" data-s="-.04" style="width:min(26vw,300px);aspect-ratio:1;background:var(--l);left:-6vw;top:-6vw"></div>
+  <div class="inner">
+    <img class="logo rv" src="assets/logo-pill.png" alt="With Women">
+    <h1 class="rv" style="--i:1">Thank you for a brilliant 2026</h1>
+    <p class="lead rv" style="--i:2">Join the conversation on Slack</p>
+    <span class="cta rv zoom" style="--i:3">#with-women</span>
+  </div>
+</section>
+
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section'));
+  var q=location.search;
+  if(q.indexOf("static")>-1)document.body.classList.add("static");
+  var only=q.match(/[?&]only=(\d+)/);if(only){secs.forEach(function(s,i){if(i!==+only[1]-1)s.style.display="none"})}
+  // dots
+  var dots=document.getElementById('dots');
+  secs.forEach(function(s,i){var a=document.createElement('a');a.href='#';a.title=s.dataset.name;a.setAttribute('aria-label',s.dataset.name);a.onclick=function(e){e.preventDefault();s.scrollIntoView({behavior:'smooth'})};dots.appendChild(a)});
+  var da=[].slice.call(dots.children);
+  // count-up
+  function count(el){
+    var to=+el.dataset.count,suf=el.dataset.suffix||'',comma=el.dataset.comma,t0=null,dur=1400;
+    if(window.matchMedia("(prefers-reduced-motion:reduce)").matches||document.body.classList.contains("static"))return;
+    function f(ts){t0=t0||ts;var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3),v=Math.round(to*e);el.textContent=(comma?v.toLocaleString('en-GB'):v)+suf;if(p<1)requestAnimationFrame(f)}
+    requestAnimationFrame(f);
+  }
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){
+      e.target.classList.add('in');
+      e.target.querySelectorAll('[data-count]').forEach(function(c){if(!c.dataset.done){c.dataset.done=1;count(c)}});
+      var i=secs.indexOf(e.target);da.forEach(function(d,j){d.classList.toggle('on',j===i)});
+    }})},{threshold:.35});
+  secs.forEach(function(s){io.observe(s)});
+  // progress + parallax
+  var prog=document.getElementById('prog'),orbs=[].slice.call(document.querySelectorAll('.orb'));
+  var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches,tick=false;
+  function upd(){
+    var h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';
+    if(!reduce)orbs.forEach(function(o){var r=o.parentNode.getBoundingClientRect();o.style.transform='translateY('+(r.top*(+o.dataset.s||0))+'px)'});
+    tick=false;
+  }
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+  upd();
+})();
+</script>
+</body>
+</html>

@@ -130,8 +130,9 @@ h2{font-size:clamp(34px,5.4vw,72px);line-height:1.02;font-weight:900;letter-spac
 #newws h2.banner{margin:0;line-height:0}
 #newws .inner{gap:clamp(12px,2vh,22px)}
 #newws .morerow{display:flex;justify-content:flex-end}
-#newws .morerow .cta{align-self:auto;font-size:16px;padding:12px 26px}
-#newws h2.banner img{display:block;height:auto;width:auto;max-width:100%;max-height:clamp(90px,14vh,150px);border-radius:22px}
+#newws .morerow .cta{align-self:auto;font-size:19px;padding:16px 34px}
+#newws{padding-top:clamp(56px,7vh,90px);padding-bottom:clamp(56px,7vh,90px)}
+#newws h2.banner img{display:block;height:auto;width:auto;max-width:100%;max-height:clamp(110px,18vh,180px);border-radius:22px}
 a.linkstat{text-decoration:none;color:inherit;cursor:pointer;transition:box-shadow .25s}
 a.linkstat:hover,a.linkstat:focus-visible{box-shadow:0 0 0 3px var(--p)}
 a.linkstat .lbl{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
@@ -162,18 +163,19 @@ section.tech ul.list li:nth-child(even):before{background:var(--l);color:var(--n
 .tech .bars3 i:nth-child(2n){background:var(--p)}
 @media (prefers-reduced-motion:reduce){.tech h2.xt{transition:none}.tech .bars3 i{animation:none}}
 /* ---- Main stage slide ---- */
-.stage{align-items:flex-start;cursor:pointer}
-.stage .stagebg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
-.stage .tw{animation:tw 2.8s ease-in-out infinite;animation-delay:var(--d);transform-box:fill-box;transform-origin:center}
+.mainstage{align-items:flex-start;cursor:pointer}
+.mainstage .stagebg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.mainstage .tw{animation:tw 2.8s ease-in-out infinite;animation-delay:var(--d);transform-box:fill-box;transform-origin:center}
 @keyframes tw{50%{transform:scale(.55);opacity:.45}}
-.stage .beam{animation:beam 5s ease-in-out infinite alternate}
+.mainstage .beam{animation:beam 5s ease-in-out infinite alternate}
 @keyframes beam{to{opacity:.34}}
-.stage.lit #stageTop{fill:#fff;filter:drop-shadow(0 0 26px #fff)}
-.stage .inner{align-self:flex-start;pointer-events:none;align-items:center;text-align:center}
-.stage h2{font-size:clamp(30px,4.2vw,60px)}
-.spot{position:absolute;left:50%;bottom:44%;transform:translateX(-50%);width:min(560px,86vw);z-index:2;pointer-events:none}
-.scard{background:#fff;color:var(--n);border-radius:28px;padding:clamp(20px,2.4vw,32px);box-shadow:0 24px 60px rgba(25,40,82,.45);opacity:0;transform:translateY(40px) scale(.85);text-align:center}
+.mainstage.lit #stageTop{fill:#fff;filter:drop-shadow(0 0 26px #fff)}
+.mainstage .inner{align-self:flex-start;pointer-events:none;align-items:center;text-align:center}
+.mainstage h2{font-size:clamp(30px,4.2vw,60px)}
+.spot{position:absolute;left:50%;bottom:51%;transform:translateX(-50%);width:min(560px,86vw);z-index:2;pointer-events:none}
+.scard{pointer-events:auto;cursor:default;background:#fff;color:var(--n);border-radius:28px;padding:clamp(20px,2.4vw,32px);box-shadow:0 24px 60px rgba(25,40,82,.45);opacity:0;transform:translateY(40px) scale(.85);text-align:center}
 .scard b.t{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--p);margin-bottom:8px}
+.scard a.link{color:var(--p)}
 .scard p{font-size:clamp(17px,1.8vw,22px);line-height:1.4;font-weight:600}
 .stagectl{position:absolute;right:clamp(24px,6vw,96px);bottom:clamp(20px,5vh,48px);z-index:3;display:flex;align-items:center;gap:16px}
 .sdots{display:flex;gap:8px}.sdots i{width:10px;height:10px;border-radius:50%;background:rgba(25,40,82,.25);transition:background .3s,transform .3s}
@@ -181,9 +183,9 @@ section.tech ul.list li:nth-child(even):before{background:var(--l);color:var(--n
 .snext{background:var(--n);color:#fff;border:0;border-radius:40px;padding:14px 28px;font:800 16px/1 "Helvetica Neue",Arial,sans-serif;cursor:pointer;animation:pulse 2s ease-in-out infinite}
 .snext:hover{background:var(--p)}
 @keyframes pulse{50%{box-shadow:0 0 0 10px rgba(160,53,211,.25)}}
-.stage.started .snext{animation:none}
-@media (max-width:700px){.stage .stagebg{object-position:center}.spot{bottom:40%}}
-@media (prefers-reduced-motion:reduce){.stage .tw,.stage .beam,.snext{animation:none}}
+.mainstage.started .snext{animation:none}
+@media (max-width:700px){.mainstage .stagebg{object-position:center}.spot{bottom:47%}}
+@media (prefers-reduced-motion:reduce){.mainstage .tw,.mainstage .beam,.snext{animation:none}}
 /* ---- Looking ahead: the road ---- */
 .look h1{font-size:clamp(40px,6.4vw,92px);font-style:italic;font-weight:900;letter-spacing:-.03em;line-height:1.02;color:#fff;text-shadow:.03em .03em 0 var(--p),.06em .06em 0 var(--p)}
 .road{position:relative;margin-top:clamp(10px,3vh,34px)}
@@ -537,9 +539,9 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
       <li class="rv" style="--i:2">New Confluence space: <a class="link" href="https://starlingbank.atlassian.net/wiki/spaces/WIT/overview" target="_blank" rel="noopener">Women in Tech</a></li>
       <li class="rv" style="--i:3">Responsible AI group launched in #tech-sustainable-ai-use</li>
       <li class="rv" style="--i:4">Data Talks: 25+ technical speaker sessions across the data pipeline</li>
-      <li class="rv" style="--i:5">#no-silly-questions went bank-wide: engineering, security, risk and WPT</li>
+      <li class="rv" style="--i:5">#no-silly-questions went bank-wide: <a class="link" href="https://starling.enterprise.slack.com/archives/C0AN73QB4Q5" target="_blank" rel="noopener">engineering</a>, <a class="link" href="https://starling.enterprise.slack.com/archives/C0B0FHJ4JGG" target="_blank" rel="noopener">security</a>, risk and <a class="link" href="https://starling.enterprise.slack.com/archives/C0ATJLPFD7F" target="_blank" rel="noopener">WPT</a></li>
       <li class="rv" style="--i:6">WiT demos, Data Donut Time and coffee drop-ins in the London office</li>
-      <li class="rv" style="--i:7">WIT Social on 19 Nov and the HuddleHive WIT Hackathon</li>
+      <li class="rv" style="--i:7"><a class="link" href="https://drive.google.com/file/d/1dH1Lm0iWfyelG8O8m01PJct6zKjdwLdl/view" target="_blank" rel="noopener">WIT Social on 19 Nov</a> and the HuddleHive WIT Hackathon</li>
       <li class="rv" style="--i:8">Primary school coding workshops with FutureCodeHers, plus STEM volunteering at the Science Museum</li>
       <li class="rv" style="--i:9">WIT Book Club: 20 copies of 404: Women Not Found, sessions October to December</li>
     </ul>
@@ -583,7 +585,7 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
 </section>
 
 <!-- 10 recognition -->
-<section class="n stage" id="recog" data-name="Recognition">
+<section class="n mainstage" id="recog" data-name="Recognition">
   <svg class="stagebg" viewBox="0 0 2000 1118" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <rect width="2000" height="1118" fill="#192852"/>
       <rect x="588" y="0" width="818" height="608" fill="#A035D3"/>
@@ -665,7 +667,7 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){
     if(e.isIntersecting){
       e.target.classList.add('in');
-      if(e.target.id==='awards'&&!e.target.dataset.shone&&!reduceM){e.target.dataset.shone=1;setTimeout(function(){e.target.classList.add('shine');setTimeout(function(){e.target.classList.remove('shine')},2900)},3600)}
+      if(e.target.id==='awards'&&!e.target.dataset.shone&&!reduceM){e.target.dataset.shone=1;setTimeout(function(){e.target.classList.add('shine');setTimeout(function(){e.target.classList.remove('shine');e.target.dataset.shineDone=1},2900)},3600)}
       if(e.target.id==='thanks'&&!e.target.dataset.party&&!reduceM){e.target.dataset.party=1;setTimeout(function(){titleParty(document.getElementById('thanksH'))},900)}
       if(e.target.id==='nest'&&!e.target.dataset.party&&!reduceM){e.target.dataset.party=1;setTimeout(function(){party(document.getElementById('bday'))},1450)}
       e.target.querySelectorAll('[data-count]').forEach(function(c){var t=c.closest('.tile'),n4=document.getElementById('nums');if(t&&n4.classList.contains('n-gift')&&!t.classList.contains('opened'))return;if(!c.dataset.done){c.dataset.done=1;count(c)}});
@@ -712,6 +714,8 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
       an.onfinish=(function(el){return function(){el.remove()}})(c)}
   }
   (function(){var h=document.getElementById('thanksH'),last=0;if(!h)return;h.addEventListener('mouseenter',function(){var n=Date.now();if(n-last<2500)return;last=n;titleParty(h)})})();
+  (function(){var aw=document.getElementById('awards'),st=aw&&aw.querySelector('.stage'),busy=false;if(!st)return;
+    st.addEventListener('mouseenter',function(){if(busy||reduceM||!aw.dataset.shineDone)return;busy=true;aw.classList.add('shine');setTimeout(function(){aw.classList.remove('shine');busy=false},2900)})})();
   function openGift(t){
     if(t.classList.contains('opened'))return;
     t.classList.add('opened');burst(t);
@@ -729,10 +733,10 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
   // ---- Main stage: points appear one by one, centre stage ----
   (function(){
     var sec=document.getElementById('recog');if(!sec)return;
-    var pts=[['Winner','TechWomen100 Awards 2026: Company Award for Best Employee Network.'],['Finalist','European Diversity Awards 2026: Outstanding Women\u2019s Network.'],['Fireside chat','Board Chair Colin Bell hosted Monica Risam for an all-bank talk on active allyship and network investment.'],['Always-open collabs','#embrace Black History Month interviews and #mental-health-positive Movember podcasts.']];
+    var pts=[['Winner','TechWomen100 Awards 2026: Company Award for Best Employee Network.'],['Finalist','European Diversity Awards 2026: Outstanding Women\u2019s Network.'],['Fireside chat','Board Chair Colin Bell hosted Monica Risam for an all-bank talk on active allyship and network investment.'],['Always-open collabs','<a class="link" href="https://starling.enterprise.slack.com/archives/C015LV7SMMW" target="_blank" rel="noopener">#embrace</a> Black History Month interviews and <a class="link" href="https://starling.enterprise.slack.com/archives/C02EUPNJU9J" target="_blank" rel="noopener">#mental-health-positive</a> Movember podcasts.']];
     var card=document.getElementById('scard'),T=document.getElementById('scT'),P=document.getElementById('scP'),btn=document.getElementById('snext'),dots=[].slice.call(document.querySelectorAll('#sdots i')),idx=-1;
     function show(i){
-      T.textContent=pts[i][0];P.textContent=pts[i][1];sec.classList.add('lit','started');
+      T.textContent=pts[i][0];P.innerHTML=pts[i][1];sec.classList.add('lit','started');
       dots.forEach(function(d,j){d.classList.toggle('on',j===i)});
       btn.innerHTML=i<pts.length-1?'Next &rarr;':'Replay &#8635;';
       if(card.animate&&!reduceM&&q.indexOf('static')<0){card.animate([{opacity:0,transform:'translateY(60px) scale(.8)'},{opacity:1,transform:'translateY(0) scale(1.04)',offset:.7},{opacity:1,transform:'none'}],{duration:700,easing:'cubic-bezier(.2,.8,.3,1)',fill:'forwards'});spark()}
@@ -746,7 +750,7 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
         an.onfinish=(function(el){return function(){el.remove()}})(c)}
     }
     function next(){idx=(idx+1)%pts.length;show(idx)}
-    sec.addEventListener('click',function(e){if(e.target.closest('a'))return;next()});
+    sec.addEventListener('click',function(e){if(e.target.closest('a,.scard'))return;next()});
     sec.setAttribute('tabindex','0');sec.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();next()}});
     if(q.indexOf('static')>-1){idx=0;show(0)}
   })();
@@ -762,9 +766,6 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
     }
     stops.forEach(function(s,i){s.addEventListener('click',function(){clearInterval(timer);pick(i)});s.addEventListener('mouseenter',function(){clearInterval(timer);pick(i)})});
     pick(0);
-    // gentle auto-tour until the visitor interacts
-    var cur=0,started=false,sec=document.getElementById('look');
-    new IntersectionObserver(function(es){if(es[0].isIntersecting&&!started&&!reduceM&&q.indexOf('static')<0){started=true;timer=setInterval(function(){cur=(cur+1)%D.length;pick(cur)},3500)}},{threshold:.5}).observe(sec);
   })();
   // progress + parallax
   var prog=document.getElementById('prog'),orbs=[].slice.call(document.querySelectorAll('.orb'));

@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>With-Women 2026 Wrapped</title>
+<meta name="description" content="The With-Women network's year in review: a year of firsts, and our biggest yet.">
+<link rel="icon" href="assets/logo-icon.png">
+<style>
+:root{--p:#A035D3;--n:#192852;--l:#EDCEFC;--w:#FFFFFF;--k:#000000}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-snap-type:y proximity;scroll-behavior:smooth}
+body{font-family:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--n);background:var(--n);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+section{min-height:100vh;min-height:100svh;scroll-snap-align:start;position:relative;overflow:hidden;display:flex;align-items:center;padding:clamp(72px,10vh,120px) clamp(24px,6vw,96px)}
+.inner{position:relative;z-index:1;width:100%;max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:clamp(20px,3vh,36px)}
+.n{background:var(--n);color:var(--w)}.p{background:var(--p);color:var(--w)}.l{background:var(--l);color:var(--n)}.w{background:var(--w);color:var(--n)}
+.orb{position:absolute;border-radius:50%;z-index:0;will-change:transform}
+.kicker{font-size:clamp(13px,1.4vw,17px);font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--p)}
+.n .kicker,.p .kicker{color:var(--l)}
+h1{font-size:clamp(52px,10vw,132px);line-height:.95;font-weight:900;letter-spacing:-.035em}
+h1.cover-h{font-size:clamp(48px,7vw,100px)}
+h2{font-size:clamp(34px,5.4vw,72px);line-height:1.02;font-weight:900;letter-spacing:-.03em}
+.lead{font-size:clamp(18px,2.2vw,28px);line-height:1.35;font-weight:500;max-width:46ch}
+.big{font-size:clamp(88px,19vw,260px);line-height:.85;font-weight:900;letter-spacing:-.05em}
+.grid>*{min-width:0}
+.grid{display:grid;gap:clamp(14px,2vw,24px)}
+.inner>.grid{margin-top:clamp(10px,2.5vh,30px)}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.card{border-radius:28px;padding:clamp(22px,2.6vw,36px);display:flex;flex-direction:column;gap:10px}
+.card b.t{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--p)}
+.card p{font-size:clamp(16px,1.6vw,20px);line-height:1.4;font-weight:600}
+.card small{font-size:14px;font-weight:500;opacity:.85}
+.on-w{background:var(--w);color:var(--n)}.on-l{background:var(--l);color:var(--n)}.on-p{background:var(--p);color:var(--w)}.on-n{background:var(--n);color:var(--w)}
+.on-p b.t,.on-n b.t{color:var(--l)}
+.card.read p{font-weight:400;line-height:1.7}
+.card.read strong{font-weight:800}
+.card.read p.gap{margin-top:1.1em}
+.card.read strong.hl{color:var(--p)}
+.card.read .role{display:block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--p);margin:18px 0 2px}
+.card.read .role:first-of-type{margin-top:4px}
+.card.read .intro{display:block;font-weight:500;opacity:.85}
+.num{font-size:clamp(48px,6vw,84px);font-weight:900;letter-spacing:-.04em;line-height:1}
+
+/* ---- Initiative slides ---- */
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px);align-items:center}
+.duo .col{display:flex;flex-direction:column;gap:clamp(16px,2.6vh,28px);min-width:0}
+@media (max-width:900px){.duo{grid-template-columns:1fr}}
+.rolel{display:block;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--p);margin-bottom:4px}
+.p .rolel,.n .rolel{color:var(--l)}
+.led{font-size:clamp(18px,1.8vw,24px);line-height:1.5;font-weight:400}
+.led strong,.body2 strong{font-weight:800}
+.body2{font-size:clamp(17px,1.65vw,22px);line-height:1.7;font-weight:400;max-width:36ch}
+.subt{font-size:clamp(16px,1.5vw,20px);font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--p)}
+.p .subt{color:var(--l)}
+.chips2{display:flex;flex-wrap:wrap;gap:12px}
+.chip2{border-radius:40px;padding:12px 22px;font-size:clamp(15px,1.45vw,19px);font-weight:700;line-height:1.2}
+.w .chip2{background:var(--l);color:var(--n)}
+.p .chip2,.l .chip2{background:var(--w);color:var(--n)}
+.cap{font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--p)}
+.p .cap{color:var(--l)}
+.eq{display:flex;align-items:flex-end;gap:8px;height:130px}
+.eq i{display:block;width:14px;border-radius:7px;background:var(--p);height:var(--h);animation:eq 1.15s ease-in-out infinite alternate;animation-delay:calc(var(--d)*.11s)}
+.eq i:nth-child(3n){background:var(--n)}.eq i:nth-child(3n+1){background:var(--l)}
+@keyframes eq{to{height:100%}}
+.stat2{border-radius:28px;padding:clamp(22px,2.4vw,32px);display:flex;flex-direction:column;gap:6px}
+.l .stat2{background:var(--w);color:var(--n)}
+.p .stat2{background:var(--n);color:var(--w)}
+.stat2 .num{font-size:clamp(52px,6.4vw,92px);font-weight:900;letter-spacing:-.04em;line-height:1;color:var(--p)}
+.p .stat2 .num{color:var(--l)}
+.stat2 .lbl{font-size:clamp(15px,1.4vw,18px);font-weight:600;line-height:1.35}
+.stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stats3 .num{font-size:clamp(34px,4vw,56px)}
+.note{border-radius:24px;padding:22px 26px;font-size:clamp(16px,1.5vw,19px);line-height:1.6;font-weight:500}
+.p .note{background:rgba(237,206,252,.16)}
+.l .note{background:var(--w)}
+@media (prefers-reduced-motion:reduce){.eq i{animation:none}}
+/* ---- Initiative slides: title on top, content below ---- */
+.below{display:grid;gap:clamp(16px,2vw,28px);align-items:stretch}
+@media (max-width:900px){.below{grid-template-columns:1fr !important}}
+.panel{border-radius:28px;padding:clamp(22px,2.4vw,34px);display:flex;flex-direction:column;gap:16px;justify-content:center}
+.w .panel{background:var(--l)}
+.p .panel{background:rgba(237,206,252,.16)}
+.l .panel{background:var(--w)}
+.panel .body2{max-width:none}
+.w .panel .chip2{background:var(--w)}
+.l .panel .chip2{background:var(--l)}
+.eqpanel{align-items:center}
+.eqpanel .eq{height:min(200px,24vh);gap:10px}
+.eqpanel .eq i{width:16px}
+.hled{font-size:clamp(18px,1.9vw,26px);line-height:1.5;font-weight:400}
+.hled strong{font-weight:800}
+.stats3.wide{grid-template-columns:repeat(3,1fr)}
+.stats3.wide .num{font-size:clamp(44px,5.4vw,76px)}
+.stats3.wide .stat2{flex-direction:row;align-items:center;gap:22px}
+@media (max-width:600px){.stats3.wide .stat2{flex-direction:column;align-items:flex-start;gap:6px}}
+/* ---- Podcast slide: extruded wordmark style ---- */
+.pod h2.xt{font-size:clamp(40px,7.2vw,104px);font-style:italic;font-weight:900;letter-spacing:-.025em;line-height:1.02;padding-bottom:.14em;text-shadow:0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3;transition:text-shadow 1.1s cubic-bezier(.2,.7,.2,1) .5s,opacity .8s,transform .8s}
+.pod.in h2.xt,.static .pod h2.xt{text-shadow:0.0085em 0.0085em 0 #A035D3,0.0170em 0.0170em 0 #A035D3,0.0255em 0.0255em 0 #A035D3,0.0340em 0.0340em 0 #A035D3,0.0425em 0.0425em 0 #A035D3,0.0510em 0.0510em 0 #A035D3,0.0595em 0.0595em 0 #A035D3,0.0680em 0.0680em 0 #A035D3,0.0765em 0.0765em 0 #A035D3,0.0850em 0.0850em 0 #A035D3,0.0935em 0.0935em 0 #A035D3,0.1020em 0.1020em 0 #A035D3,0.1105em 0.1105em 0 #A035D3,0.1190em 0.1190em 0 #A035D3}
+.pod .hled{color:var(--w)}
+.pod .hled strong{color:var(--l)}
+.pod .more{margin-top:clamp(14px,2.4vh,28px);font-size:clamp(16px,1.6vw,22px);font-weight:700;color:var(--l);display:flex;align-items:center;gap:12px}
+.pod .more::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--p);box-shadow:0 0 0 5px rgba(160,53,211,.3)}
+.pod .panel{background:rgba(237,206,252,.12)}
+.pod .panel .chip2{background:var(--l);color:var(--n)}
+.pod .eq i:nth-child(3n){background:var(--w)}
+@media (prefers-reduced-motion:reduce){.pod h2.xt{transition:none}}
+.pod .more{margin-top:0}
+.pod .footrow{display:flex;align-items:center;justify-content:space-between;gap:20px 28px;flex-wrap:wrap;margin-top:clamp(6px,1.6vh,20px)}
+.pod .slackcta{display:inline-flex;align-items:center;gap:10px;background:var(--l);color:var(--n);font-weight:800;font-size:clamp(15px,1.5vw,19px);padding:14px 28px;border-radius:60px;text-decoration:none;transition:transform .2s,background .2s}
+.pod .slackcta:hover{background:var(--w);transform:translateY(-2px)}
+.pod .mic{position:absolute;right:clamp(24px,8vw,140px);top:clamp(80px,13vh,150px);width:clamp(110px,15vw,210px);aspect-ratio:1;display:grid;place-items:center;z-index:0}
+.pod .mic svg{width:42%;height:auto;position:relative;animation:micbob 3s ease-in-out infinite}
+.pod .mic .ring{position:absolute;inset:0;border-radius:50%;border:3px solid var(--l);opacity:0;animation:ripple 3.6s ease-out infinite}
+.pod .mic .ring:nth-child(2){animation-delay:1.2s}.pod .mic .ring:nth-child(3){animation-delay:2.4s}
+@keyframes ripple{0%{transform:scale(.35);opacity:.75}100%{transform:scale(1.5);opacity:0}}
+@keyframes micbob{50%{transform:translateY(-8px) rotate(-4deg)}}
+.pod .air{position:absolute;top:16px;left:18px;display:flex;align-items:center;gap:8px;font:800 12px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.14em;color:var(--w)}
+.pod .air::before{content:"";width:10px;height:10px;border-radius:50%;background:#A035D3;box-shadow:0 0 0 0 rgba(237,206,252,.7);animation:onair 1.4s ease-out infinite}
+@keyframes onair{to{box-shadow:0 0 0 12px rgba(237,206,252,0)}}
+.pod .eqpanel{position:relative}
+.pod .chip2{animation:chipfloat 4s ease-in-out infinite}
+.pod .chip2:nth-child(2n){animation-delay:-1.3s}.pod .chip2:nth-child(3n){animation-delay:-2.6s}
+@keyframes chipfloat{50%{translate:0 -4px}}
+@media (max-width:900px){.pod .mic{display:none}}
+@media (prefers-reduced-motion:reduce){.pod .mic svg,.pod .mic .ring,.pod .air::before,.pod .chip2{animation:none}}
+
+/* ---- NeWWs slide: banner, linked stat, newspaper panels ---- */
+#newws h2.banner{margin:0;line-height:0}
+#newws .inner{gap:clamp(12px,2vh,22px)}
+#newws .morerow{display:flex;justify-content:flex-end}
+#newws .morerow .cta{align-self:auto;font-size:19px;padding:16px 34px}
+#newws{padding-top:clamp(56px,7vh,90px);padding-bottom:clamp(56px,7vh,90px)}
+#newws h2.banner img{display:block;height:auto;width:auto;max-width:100%;max-height:clamp(110px,18vh,180px);border-radius:22px}
+a.linkstat{text-decoration:none;color:inherit;cursor:pointer;transition:box-shadow .25s}
+a.linkstat:hover,a.linkstat:focus-visible{box-shadow:0 0 0 3px var(--p)}
+a.linkstat .lbl{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+a.linkstat .pillink{background:var(--p);color:#fff;font-size:.82em;font-weight:800;padding:5px 12px;border-radius:20px;letter-spacing:.02em;transition:background .2s}
+a.linkstat:hover .pillink{background:var(--n)}
+.paper{background:#fff!important;color:#000;border-radius:6px;font-family:Georgia,"Times New Roman",serif;border:2px solid var(--n);box-shadow:7px 7px 0 var(--p);gap:12px}
+.paper .mast{font-family:Georgia,"Times New Roman",serif;font-weight:900;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(13px,1.2vw,16px);color:#000;background:transparent;text-align:center;border-top:3px double var(--n);border-bottom:3px double var(--n);padding:8px 0;opacity:1}
+.paper .body2{font-family:Georgia,"Times New Roman",serif;color:#000;text-align:justify;hyphens:auto;line-height:1.55;font-size:clamp(15px,1.4vw,18px)}
+.paper .body2 strong{color:var(--p)}
+.paper .body2.drop::first-letter{float:left;font-size:3.3em;line-height:.8;font-weight:900;padding:.06em .1em 0 0;color:var(--p)}
+.paper .chips2{gap:8px}
+.l .panel.paper .chip2{background:transparent;color:#000;border:3px solid var(--p);border-radius:0;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-style:italic;padding:7px 13px;animation:none}
+.l .panel.paper .chip2:nth-child(3n+2){border-color:var(--n)}
+.l .panel.paper .chip2:nth-child(3n){border-color:var(--l)}
+/* ---- Techno Club slide ---- */
+.tech h2.xt{font-size:clamp(34px,5.2vw,76px);font-style:italic;font-weight:900;letter-spacing:-.025em;line-height:1.05;padding-bottom:.12em;text-shadow:0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3;transition:text-shadow 1.1s cubic-bezier(.2,.7,.2,1) .5s,opacity .8s,transform .8s}
+.tech.in h2.xt,.static .tech h2.xt{text-shadow:0.0085em 0.0085em 0 #A035D3,0.0170em 0.0170em 0 #A035D3,0.0255em 0.0255em 0 #A035D3,0.0340em 0.0340em 0 #A035D3,0.0425em 0.0425em 0 #A035D3,0.0510em 0.0510em 0 #A035D3,0.0595em 0.0595em 0 #A035D3,0.0680em 0.0680em 0 #A035D3,0.0765em 0.0765em 0 #A035D3,0.0850em 0.0850em 0 #A035D3}
+.tech ul.list{counter-reset:t;gap:14px}
+.tech ul.list li{padding:18px 22px;background:rgba(237,206,252,.1);border:1.5px solid rgba(237,206,252,.28);border-radius:20px;transition:background .25s,border-color .25s,box-shadow .25s}
+.tech ul.list li:hover{background:rgba(160,53,211,.28);border-color:var(--l);box-shadow:0 0 28px rgba(160,53,211,.45)}
+.tech ul.list li.rv{opacity:0;transform:translateX(-90px) rotate(-3deg) scale(.94);transition:opacity .6s ease,transform .9s cubic-bezier(.2,1.2,.3,1),background .25s,border-color .25s,box-shadow .25s;transition-delay:calc(var(--i,0)*120ms),calc(var(--i,0)*120ms),0s,0s,0s}
+.tech ul.list li.rv:nth-child(even){transform:translateX(90px) rotate(3deg) scale(.94)}
+.tech.in ul.list li.rv,.static .tech ul.list li.rv{opacity:1;transform:none}
+section.tech ul.list li:before{display:none!important;content:counter(t,decimal-leading-zero);left:18px;top:50%;margin-top:-20px;width:40px;height:40px;background:var(--p);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:900;letter-spacing:.02em;box-shadow:0 0 0 4px rgba(160,53,211,.3)}
+section.tech ul.list li:nth-child(even):before{background:var(--l);color:var(--n);box-shadow:0 0 0 4px rgba(237,206,252,.2)}
+.tech .bars3{display:flex;gap:6px;align-items:flex-end;height:34px;margin-bottom:-4px}
+.tech .bars3 i{display:block;width:7px;border-radius:4px;background:var(--l);height:var(--h);animation:eq 1s ease-in-out infinite alternate;animation-delay:calc(var(--d)*.12s)}
+.tech .bars3 i:nth-child(2n){background:var(--p)}
+@media (prefers-reduced-motion:reduce){.tech h2.xt{transition:none}.tech .bars3 i{animation:none}}
+/* ---- Main stage slide ---- */
+.mainstage{align-items:flex-start;cursor:pointer}
+.mainstage .stagebg{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+.mainstage .tw{animation:tw 2.8s ease-in-out infinite;animation-delay:var(--d);transform-box:fill-box;transform-origin:center}
+@keyframes tw{50%{transform:scale(.55);opacity:.45}}
+.mainstage .beam{animation:beam 5s ease-in-out infinite alternate}
+@keyframes beam{to{opacity:.34}}
+.mainstage.lit #stageTop{fill:#fff;filter:drop-shadow(0 0 26px #fff)}
+.mainstage .inner{align-self:flex-start;pointer-events:none;align-items:center;text-align:center}
+.mainstage h2{font-size:clamp(30px,4.2vw,60px)}
+.spot{position:absolute;left:50%;bottom:51%;transform:translateX(-50%);width:min(560px,86vw);z-index:2;pointer-events:none}
+.scard{pointer-events:auto;cursor:default;background:#fff;color:var(--n);border-radius:28px;padding:clamp(20px,2.4vw,32px);box-shadow:0 24px 60px rgba(25,40,82,.45);opacity:0;transform:translateY(40px) scale(.85);text-align:center}
+.scard b.t{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--p);margin-bottom:8px}
+.scard a.link{color:var(--p)}
+.scard p{font-size:clamp(17px,1.8vw,22px);line-height:1.4;font-weight:600}
+.stagectl{position:absolute;right:clamp(24px,6vw,96px);bottom:clamp(20px,5vh,48px);z-index:3;display:flex;align-items:center;gap:16px}
+.sdots{display:flex;gap:8px}.sdots i{width:10px;height:10px;border-radius:50%;background:rgba(25,40,82,.25);transition:background .3s,transform .3s}
+.sdots i.on{background:var(--p);transform:scale(1.3)}
+.snext{background:var(--n);color:#fff;border:0;border-radius:40px;padding:14px 28px;font:800 16px/1 "Helvetica Neue",Arial,sans-serif;cursor:pointer;animation:pulse 2s ease-in-out infinite}
+.snext:hover{background:var(--p)}
+@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(160,53,211,.25)}}
+.mainstage.started .snext{animation:none}
+@media (max-width:700px){.mainstage .stagebg{object-position:center}.spot{bottom:47%}}
+@media (prefers-reduced-motion:reduce){.mainstage .tw,.mainstage .beam,.snext{animation:none}}
+/* ---- Looking ahead: the road ---- */
+.look h1{font-size:clamp(40px,6.4vw,92px);font-style:italic;font-weight:900;letter-spacing:-.03em;line-height:1.02;color:#fff;text-shadow:.03em .03em 0 var(--p),.06em .06em 0 var(--p)}
+.road{position:relative;margin-top:clamp(10px,3vh,34px)}
+.rline{position:absolute;left:10%;right:10%;top:34px;height:6px;border-radius:3px;background:rgba(237,206,252,.22);overflow:hidden}
+.rline i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--p),var(--l));transform:scaleX(0);transform-origin:left;transition:transform 2.4s cubic-bezier(.4,.1,.2,1) .5s}
+.look.in .rline i,.static .look .rline i{transform:none}
+.stops{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.stop{background:none;border:0;color:#fff;font:inherit;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;cursor:pointer;padding:0 6px 8px}
+.stop .node{width:74px;height:74px;border-radius:50%;background:var(--p);color:#fff;display:grid;place-items:center;border:4px solid var(--n);box-shadow:0 0 0 3px var(--p);transition:transform .35s cubic-bezier(.2,1.4,.3,1),background .3s,color .3s,box-shadow .3s}
+.stop .node svg{width:32px;height:32px}
+.stop:hover .node{transform:scale(1.1)}
+.stop.on .node{background:var(--l);color:var(--n);box-shadow:0 0 0 3px var(--l),0 0 34px rgba(237,206,252,.55);transform:scale(1.12)}
+.stop .ltag{margin-top:8px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--l);opacity:.8}
+.stop b{font-size:clamp(14px,1.35vw,19px);line-height:1.25;font-weight:800;opacity:.7;transition:opacity .3s}
+.stop.on b,.stop:hover b{opacity:1}
+.stop .lsub{font-size:clamp(12px,1.1vw,14px);line-height:1.3;font-weight:600;opacity:.75}
+.detail{background:rgba(237,206,252,.12);border:1.5px solid rgba(237,206,252,.3);border-radius:26px;padding:clamp(20px,2.4vw,32px);min-height:140px;display:flex;flex-direction:column;gap:14px;justify-content:center;position:relative}
+.detail p{font-size:clamp(18px,2vw,26px);line-height:1.4;font-weight:600;color:#fff}
+.dhint{position:absolute;right:20px;bottom:12px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.5}
+.lchips{display:flex;flex-wrap:wrap;gap:8px}
+.lchips span{background:var(--l);color:var(--n);border-radius:30px;padding:7px 15px;font-size:15px;font-weight:700}
+@media (max-width:760px){.rline{display:none}.stops{grid-template-columns:1fr 1fr;gap:16px 8px}.stop .node{width:60px;height:60px}}
+@media (prefers-reduced-motion:reduce){.rline i{transition:none}.stop .node{transition:none}}
+/* ---- Awards stage ---- */
+#awards{padding-top:clamp(56px,8vh,96px);padding-bottom:clamp(28px,4vh,48px)}
+#awards .inner{gap:clamp(14px,2.5vh,26px)}
+.ahead{display:flex;flex-direction:column;gap:clamp(14px,2.5vh,26px)}
+.ahead .atext{display:flex;flex-direction:column;gap:clamp(20px,3vh,36px)}
+.ahead .aside{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.astage-foot{display:flex;justify-content:flex-end;width:var(--sw)}
+.astage-foot .cta{align-self:auto;font-size:16px;padding:12px 26px}
+.ahead .lead{font-size:clamp(17px,1.7vw,24px);max-width:none}
+.awards-grid{--sw:min(calc((100% + 100vw - 2*clamp(24px,6vw,96px))/2),max(calc((100vh - 400px)*2.344),520px))}
+.stage{width:var(--sw)}
+.stage svg{display:block;width:100%;height:auto;overflow:visible}
+.ped{opacity:0;transform:translateY(36px);transition:transform .8s cubic-bezier(.2,.9,.3,1.1) calc(.3s + var(--i)*.9s),opacity .5s calc(.3s + var(--i)*.9s)}
+.cyl{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform 1.1s cubic-bezier(.3,.7,.2,1) calc(.9s + var(--i)*.9s)}
+.topd{opacity:0;transform:translateY(calc(var(--h)*1px));transition:transform 1.1s cubic-bezier(.3,.7,.2,1) calc(.9s + var(--i)*.9s),opacity .3s calc(.9s + var(--i)*.9s)}
+.in .ped,.static .ped{opacity:1;transform:none}
+.in .cyl,.static .cyl{transform:none}
+.in .topd,.static .topd{opacity:1;transform:none}
+.spk{transform-box:fill-box;transform-origin:center;animation:twinkle 3.2s ease-in-out infinite}
+@keyframes shine{0%{scale:1;opacity:.5;filter:none}35%,65%{scale:2.1;opacity:1;filter:drop-shadow(0 0 7px #FFFFFF) drop-shadow(0 0 18px #EDCEFC)}100%{scale:1;opacity:.5;filter:none}}
+.shine .spk{animation:shine 2.8s ease-in-out 1 !important}
+.shine-hold .spk{scale:2.1;opacity:1;filter:drop-shadow(0 0 7px #FFFFFF) drop-shadow(0 0 18px #EDCEFC)}
+@keyframes twinkle{0%,100%{opacity:.35}50%{opacity:1}}
+.legend{display:none;list-style:none;grid-template-columns:repeat(2,1fr);gap:10px 18px;font-size:16px;font-weight:600}
+.legend strong{font-size:24px;font-weight:900;color:var(--l);margin-right:4px}
+@media (max-width:700px){.plabel{display:none}.legend{display:grid}}
+/* ---- By the numbers: tiles + interactive variants ---- */
+.on-p{--tbg:var(--p);--tfg:var(--w);--dot:var(--l);--rib:var(--l)}
+.on-l{--tbg:var(--l);--tfg:var(--n);--dot:var(--p);--rib:var(--p)}
+.on-w{--tbg:var(--w);--tfg:var(--n);--dot:var(--p);--rib:var(--p)}
+.on-n{--tbg:var(--n);--tfg:var(--w);--dot:var(--l);--rib:var(--l)}
+.tile{position:relative;border-radius:28px;min-height:200px}
+.tile .flip{display:block}
+.face{padding:clamp(22px,2.4vw,32px);min-height:200px;border-radius:28px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.tile .num{color:var(--p)}.tile.on-p .num,.tile.on-n .num{color:var(--w)}.tile.on-n .num{color:var(--l)}
+.tile .face{position:relative}
+.tile .lbl{font-size:15px;line-height:1.35;font-weight:600}
+.back,.tip,.wrap{display:none}
+.back p{font-size:16px;line-height:1.6;font-weight:500}
+.tile[role=button]{cursor:pointer}
+.tile:focus-visible{outline:3px solid var(--w);outline-offset:3px}
+/* flip */
+.n-flip .tile{background:none;height:230px;perspective:1100px}
+.n-flip .flip{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.n-flip .face{position:absolute;inset:0;background:var(--tbg);color:var(--tfg);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.n-flip .back{display:flex;transform:rotateY(180deg)}
+.n-flip .tile.flipped .flip{transform:rotateY(180deg)}
+.n-flip .tip{display:none;position:absolute;right:20px;bottom:14px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.7;color:var(--tfg);z-index:1}
+.n-flip .tip:before{content:"Flip \21BB"}
+.n-flip .tile.opened .tip{display:block}
+.n-flip.n-gift .tile{background:none}
+/* gifts */
+.n-gift .tile{background:var(--tbg);color:var(--tfg)}
+.n-gift .front{opacity:0;transition:opacity .6s .5s}
+.n-gift .tile.opened .front{opacity:1}
+.n-gift .wrap{display:block;position:absolute;inset:0;border-radius:28px;background:var(--tbg);z-index:2;cursor:pointer;overflow:hidden;transition:opacity .5s .55s}
+.n-gift .gbody{position:absolute;left:0;right:0;top:0;height:34%;background:var(--rib);opacity:.22}
+.n-gift .rib{position:absolute;background:var(--rib);transition:transform .6s cubic-bezier(.6,0,.4,1)}
+.n-gift .rib.v{left:50%;margin-left:-22px;width:44px;top:0;bottom:0}
+.n-gift .rib.h{top:34%;margin-top:-22px;height:44px;left:0;right:0}
+.n-gift .bow{position:absolute;left:50%;top:34%;width:0;height:0;transition:transform .6s cubic-bezier(.6,0,.4,1),opacity .4s}
+.n-gift .bow i{position:absolute;display:block;width:60px;height:34px;border:11px solid var(--rib);border-radius:50%;top:-52px}
+.n-gift .bow i:first-child{left:-62px;transform:rotate(-28deg)}
+.n-gift .bow i:last-child{left:2px;transform:rotate(28deg)}
+.n-gift .bow:after{content:"";position:absolute;left:-14px;top:-18px;width:28px;height:28px;border-radius:8px;background:var(--rib)}
+.n-gift .gtxt{display:block;position:absolute;left:50%;transform:translateX(-50%);bottom:16px;white-space:nowrap;padding:7px 14px;border-radius:16px;background:var(--tbg);text-align:center;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--tfg);z-index:1}
+.n-gift .tile:not(.opened) .bow{animation:wiggle 2.6s ease-in-out infinite;animation-delay:calc(var(--i,0)*.25s)}
+@keyframes wiggle{0%,100%{transform:rotate(0)}8%{transform:rotate(-6deg)}16%{transform:rotate(6deg)}24%{transform:rotate(0)}}
+.n-gift .tile.opened .wrap{opacity:0;pointer-events:none}
+.n-gift .tile.opened .rib.v{transform:translateY(-130%)}
+.n-gift .tile.opened .rib.h{transform:translateX(130%)}
+.n-gift .tile.opened .bow{transform:translateY(-90px) rotate(30deg) scale(1.4);opacity:0}
+.n-gift .tile.opened .gtxt{opacity:0}
+.n-gift .tile:not(.opened):hover .wrap{transform:scale(1.02);transition:transform .25s}
+.n-gift .unwrapall{display:inline-block;align-self:flex-start;background:transparent;color:var(--l);border:2px solid var(--l);border-radius:30px;padding:12px 26px;font:800 15px/1 "Helvetica Neue",Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+.n-gift .unwrapall:hover{background:var(--l);color:var(--n)}
+.inl{color:inherit;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+#nest .panel .cap{line-height:1.9;margin-bottom:6px}
+.inl:hover{color:var(--l)}
+.bday{position:relative;overflow:visible;cursor:pointer}
+.bday .confetti{left:50%;top:30%;z-index:5}
+#thanksH{position:relative;overflow:visible;cursor:default}
+.confetti{position:absolute;left:50%;top:40%;width:10px;height:6px;border-radius:2px;z-index:3;pointer-events:none}
+@media (prefers-reduced-motion:reduce){.n-gift .tile:not(.opened) .bow{animation:none}}
+.cta{display:inline-block;background:var(--l);color:var(--n);font-weight:800;font-size:clamp(18px,2vw,26px);padding:16px 36px;border-radius:60px;text-decoration:none;align-self:flex-start}
+.l .cta,.w .cta{background:var(--p);color:var(--w)}
+.bars{display:flex;flex-direction:column;gap:14px}
+.bar{height:64px;border-radius:32px;display:flex;align-items:center;padding:0 28px;font-weight:800;font-size:clamp(14px,1.6vw,19px);transform-origin:left;white-space:nowrap}
+.split{display:flex;height:96px;border-radius:48px;overflow:hidden;font-weight:900;font-size:clamp(16px,2.2vw,28px)}
+.split div{display:flex;align-items:center;justify-content:center;transform-origin:left}
+ul.list{list-style:none;display:grid;gap:16px}
+ul.list li{position:relative;padding-left:46px;font-size:clamp(16px,1.7vw,21px);line-height:1.4;font-weight:600}
+ul.list li:before{content:"";position:absolute;left:0;top:.2em;width:24px;height:24px;border-radius:50%;background:var(--p)}
+.n ul.list li:before,.p ul.list li:before{background:var(--l)}
+.chips{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+.chip{background:var(--w);color:var(--n);border-radius:40px;padding:14px 30px;font-weight:800;font-size:clamp(16px,1.8vw,22px)}
+.chip em{font-style:normal;color:var(--p);font-weight:700}
+.logo{height:clamp(44px,6vw,72px);align-self:flex-start}
+.dots{position:fixed;right:18px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:10px;z-index:10}
+.dots a{width:10px;height:10px;border-radius:50%;background:var(--l);opacity:.45;border:2px solid var(--n);transition:.3s}
+.dots a.on{opacity:1;background:var(--p);transform:scale(1.5)}
+.bar-top{position:fixed;left:0;top:0;height:5px;background:var(--p);width:0;z-index:11}
+.hint{display:inline-block;align-self:flex-start;font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--l);text-decoration:none;animation:bob 2s ease-in-out infinite}
+.hint:hover,.hint:focus-visible{color:var(--w);outline:none;animation-play-state:paused}
+.titlewrap{position:relative}
+.badges{position:absolute;right:3vw;top:50%;transform:translateY(-50%);width:min(34vw,500px,49vh);display:flex;flex-direction:column}
+.badge{position:relative;width:62%;aspect-ratio:1}
+.badge svg{position:absolute;inset:0;width:100%;height:100%;display:block;overflow:visible;filter:drop-shadow(0 14px 26px rgba(0,0,0,.28))}
+.badge img{position:absolute;left:-18%;top:-18%;width:136%;height:136%;max-width:none;animation:spin 48s linear infinite;pointer-events:none}
+.b1{align-self:flex-start}.b2{align-self:flex-end;margin-top:-6%}.b3{align-self:flex-start;margin-top:-6%}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (max-width:900px){.titlewrap{display:contents}.badges{order:10;position:static;transform:none;width:100%;max-width:460px;display:flex;flex-direction:row;gap:14px}.badge{flex:1;width:auto}.b2,.b3{margin-top:0;align-self:auto}}
+@keyframes bob{50%{transform:translateY(8px)}}
+a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
+/* reveal */
+.rv{opacity:0;transform:translateY(36px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*110ms)}
+.rv.zoom{transform:scale(.82)}.badge.rv{transform:scale(.6) rotate(-12deg)}.in .badge.rv,.static .badge.rv{transform:none}.rv.wipe{transform:scaleX(0);opacity:1;transition:transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*140ms)}
+.in .rv,.static .rv{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.shine .spk{animation:none !important}.astage-foot .cta{opacity:1;transform:none;pointer-events:auto;transition:none}.ped,.topd{opacity:1;transform:none;transition:none}.cyl{transform:none;transition:none}.spk{animation:none}.rv,.rv.wipe{opacity:1;transform:none;transition:none}.hint,.badge img{animation:none}html{scroll-behavior:auto}}
+@media (max-width:700px){.dots{display:none}}
+</style>
+</head>
+<body>
+<div class="bar-top" id="prog"></div>
+<nav class="dots" id="dots" aria-label="Sections"></nav>
+
+<!-- 1 cover -->
+<section class="n" data-name="Cover">
+  <div class="orb cov1" data-s=".06" style="width:min(70vw,760px);aspect-ratio:1;background:var(--p);right:-18vw;top:-14vw"></div>
+  <div class="orb cov2" data-s="-.04" style="width:min(40vw,420px);aspect-ratio:1;background:var(--l);right:-8vw;bottom:-10vw"></div>
+  <div class="inner">
+    <img class="logo rv" src="assets/logo-pill.png" alt="With Women">
+    <div class="kicker rv" style="--i:1;margin-top:6vh">The year in review</div>
+    <div class="titlewrap">
+      <h1 class="rv cover-h" style="--i:2">With-Women<br><span style="color:var(--l)">2026</span> Wrapped</h1>
+
+      <div class="badges">
+        <div class="badge b1 rv zoom" style="--i:3" role="img" aria-label="Drive gender equality across the bank"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="99" fill="#FFFFFF" stroke="#000000" stroke-width="1"/><circle cx="100" cy="100" r="74" fill="#A26BFA"/><g stroke="#FFFFFF" stroke-width="13" stroke-linecap="round"><line x1="82" y1="88" x2="118" y2="88"/><line x1="82" y1="114" x2="118" y2="114"/></g></svg><img src="assets/ring-equality.png" alt=""></div>
+        <div class="badge b2 rv zoom" style="--i:4" role="img" aria-label="Improve the working lives of women at Starling"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="99" fill="#FFFFFF" stroke="#000000" stroke-width="1"/><circle cx="100" cy="100" r="74" fill="#A26BFA"/><g fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"><polyline points="76,98 100,74 124,98"/><polyline points="82,126 100,108 118,126"/></g></svg><img src="assets/ring-handup.png" alt=""></div>
+        <div class="badge b3 rv zoom" style="--i:5" role="img" aria-label="Empower women to bring their whole selves to work"><svg viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="99" fill="#FFFFFF" stroke="#000000" stroke-width="1"/><circle cx="100" cy="100" r="74" fill="#A26BFA"/><path fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linejoin="round" d="M100 130 L74 102 C64 90 70 74 84 74 C92 74 97 79 100 85 C103 79 108 74 116 74 C130 74 136 90 126 102 Z"/></svg><img src="assets/ring-heart.png" alt=""></div>
+      </div>
+    </div>
+    <p class="lead rv" style="--i:3">A year of firsts, and our biggest yet.</p>
+    <a class="hint rv" style="--i:4" href="#s2">Scroll to unwrap &darr;</a>
+  </div>
+</section>
+
+<!-- 2 growing the circle -->
+<section class="l" id="s2" data-name="Turning Up the Volume">
+  <div class="inner">
+    <div class="kicker rv">New voices. New city. Bigger stage.</div>
+    <h2 class="rv" style="--i:1">Turning Up the Volume</h2>
+    <div class="grid g3">
+      <div class="card read on-w rv" style="--i:2"><p><span class="intro">Joining <strong>Nike Shoge</strong> in this adventure:</span><span class="role">New Executive Sponsor</span><strong>Monica Risam</strong> (General Counsel)<span class="role">New Co-Chairs</span><strong>Millie Norton</strong> &amp; <strong>Pierre-Antoine Duprat</strong></p></div>
+      <div class="card read on-w rv" style="--i:3"><b class="t">Going international</b><p>Launched our first international branch in <strong>Sydney, Australia</strong>.</p><p class="gap">Led by <strong>Millie Norton</strong> and <strong>Bernadette</strong> (CCBO), bringing together <strong class="hl">35 staff members</strong> into the community.</p></div>
+      <div class="card read on-p rv" style="--i:4"><b class="t">Senior representation</b><div class="num" data-count="47" data-suffix="%" data-dur="3200">47%</div><p>Supported Starling Bank in maintaining a strong <strong>senior female leadership</strong> representation.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 members -->
+<section class="p" data-name="Members">
+  <div class="orb" data-s=".05" style="width:min(60vw,620px);aspect-ratio:1;background:var(--n);left:-18vw;bottom:-22vw"></div>
+  <div class="orb" data-s="-.05" style="width:min(36vw,420px);aspect-ratio:1;background:var(--l);right:-8vw;bottom:8vh"></div>
+  <div class="inner">
+    <div class="kicker rv">Our community</div>
+    <div class="big rv zoom" style="--i:1"><span data-count="1000" data-suffix="+" data-comma="1">1,000+</span></div>
+    <h2 class="rv" style="--i:2">active members across Starling Group</h2>
+    <p class="lead rv" style="--i:3">That's 30% of the company, and we're not done yet.</p>
+    <div class="card on-w rv" style="--i:4;max-width:560px"><b class="t">Call to action</b><p>Invite your colleagues to join the conversation in Slack: <a class="link" style="color:var(--p)" href="https://starling.enterprise.slack.com/archives/C0558MW3H1R" target="_blank" rel="noopener">#with-women</a></p></div>
+  </div>
+</section>
+
+<!-- 4 numbers -->
+<section class="n n-gift n-flip" id="nums" data-name="2026 Stats That Hit Different">
+  <div class="inner">
+    <div class="kicker rv">By the numbers</div>
+    <h2 class="rv" style="--i:1">2026 Stats That Hit Different</h2>
+    <div class="grid g3" id="tiles">
+      <div class="tile on-p rv zoom" style="--i:2"><div class="flip"><div class="face front"><div class="num">~<span data-count="500">500</span></div><span class="lbl">applicants for Mentorship Programme 2026, across Starling Group (incl. Engine and Fleet Mortgages)</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
+      <div class="tile on-l rv zoom" style="--i:3"><div class="flip"><div class="face front"><div class="num"><span data-count="106">106</span></div><span class="lbl">nominations to the inaugural With Women Awards</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
+      <div class="tile on-w rv zoom" style="--i:4"><div class="flip"><div class="face front"><div class="num"><span data-count="124">124</span>+</div><span class="lbl">colleagues supported Starling Nest in its 1st year</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
+      <div class="tile on-l rv zoom" style="--i:5"><div class="flip"><div class="face front"><div class="num"><span data-count="21">21</span></div><span class="lbl">Unsung Women nominations for the Women in Tech Spotlight Series</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
+      <div class="tile on-p rv zoom" style="--i:6"><div class="flip"><div class="face front"><div class="num"><span data-count="318">318</span></div><span class="lbl">colleagues kept up to date on women's news through The NeWWs</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
+      <div class="tile on-w rv zoom" style="--i:7"><div class="flip"><div class="face front"><div class="num"><span data-count="30">30</span>+</div><span class="lbl">readers joined the book club, reading <em>The Women</em> by Kristin Hannah</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
+    </div>
+    <button class="unwrapall" id="unwrapAll" type="button">Unwrap all</button>
+  </div>
+</section>
+
+<!-- 5a podcast -->
+<section class="n pod" id="podcast" data-name="Wellness &amp; Health Podcast">
+  <div class="mic" aria-hidden="true"><span class="ring"></span><span class="ring"></span><span class="ring"></span><svg viewBox="0 0 24 24" fill="none" stroke="#EDCEFC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3" fill="#A035D3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg></div>
+    <div class="inner">
+    <div class="kicker rv">New initiatives, on-repeat</div>
+    <h2 class="rv xt" style="--i:1">Wellness &amp; Health<br>Podcast Series</h2>
+    <p class="hled rv" style="--i:2">Led by <strong>Medina Ford</strong></p>
+    <div class="below" style="grid-template-columns:1.5fr 1fr">
+      <div class="panel rv" style="--i:3">
+        <p class="body2">Produced dedicated podcasts and live sessions covering:</p>
+        <div class="chips2"><span class="chip2 rv" style="--i:4">PCOS</span><span class="chip2 rv" style="--i:5">Menopause</span><span class="chip2 rv" style="--i:6">Perimenopause</span><span class="chip2 rv" style="--i:7">HRT</span><span class="chip2 rv" style="--i:8">Mental health awareness</span></div>
+      </div>
+      <div class="panel eqpanel rv" style="--i:4"><div class="air">ON AIR</div><div class="eq" aria-hidden="true"><i style="--h:35%;--d:0"></i><i style="--h:70%;--d:1"></i><i style="--h:45%;--d:2"></i><i style="--h:90%;--d:3"></i><i style="--h:55%;--d:4"></i><i style="--h:80%;--d:5"></i><i style="--h:40%;--d:6"></i><i style="--h:65%;--d:7"></i><i style="--h:30%;--d:8"></i><i style="--h:75%;--d:9"></i><i style="--h:50%;--d:10"></i><i style="--h:85%;--d:11"></i><i style="--h:40%;--d:12"></i><i style="--h:70%;--d:13"></i><i style="--h:55%;--d:14"></i></div></div>
+    </div>
+    <div class="footrow rv" style="--i:9"><p class="more">With more exciting episodes and sessions on the way</p><a class="slackcta" href="https://starling.enterprise.slack.com/archives/C0B7HV9PF63" target="_blank" rel="noopener">Join the conversation →</a></div>
+  </div>
+</section>
+
+<!-- 5b nest -->
+<section class="p" id="nest" data-name="Starling Nest">
+  <div class="inner">
+    <div class="kicker rv">New initiatives, on-repeat</div>
+    <h2 class="rv" style="--i:1">Starling Nest</h2>
+    <div class="subt rv" style="--i:2">Family &amp; Caring Network</div>
+    <p class="hled rv" style="--i:3">Led by <strong>Kari Harding</strong></p>
+    <div class="below" style="grid-template-columns:1fr 1.35fr 1fr">
+      <div class="stat2 rv zoom bday" id="bday" style="--i:4;justify-content:center"><div class="num"><span data-count="124">124</span>+</div><div class="lbl">members as Nest celebrated its <strong>1st birthday</strong></div></div>
+      <div class="panel rv" style="--i:5">
+        <div class="cap">New <a class="inl" href="https://starlingbank.atlassian.net/wiki/spaces/AO/pages/1074498188/The+Nest" target="_blank" rel="noopener"><strong>Confluence</strong></a> and webpage hubs covering</div>
+        <div class="chips2"><span class="chip2 rv" style="--i:6">IVF</span><span class="chip2 rv" style="--i:7">Infertility</span><span class="chip2 rv" style="--i:8">Baby &amp; child loss</span><span class="chip2 rv" style="--i:9">Childless not by choice</span><span class="chip2 rv" style="--i:10">Parental leave returner toolkits</span></div>
+      </div>
+      <div class="panel rv" style="--i:6"><p class="body2" style="font-weight:500">Established <strong>manager checklists</strong> and <strong>returner frameworks</strong>, integrated with the People Team.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5c newws -->
+<section class="l" id="newws" data-name="The NeWWs">
+  <div class="inner">
+    <div class="kicker rv">New initiatives, on-repeat</div>
+    <h2 class="rv banner" style="--i:1"><img src="assets/newws-banner.png" alt="The NeWWs" width="2000" height="552"></h2>
+    <p class="hled rv" style="--i:2">Led by <strong>Sophie Bolland</strong>, <strong>Louise Nunan</strong> and <strong>Ewa Pecherzewska</strong></p>
+    <div class="stats3 wide">
+      <div class="stat2 rv zoom" style="--i:3"><div class="num"><span data-count="11">11</span></div><div class="lbl">editions</div></div>
+      <div class="stat2 rv zoom" style="--i:4"><div class="num"><span data-count="700">700</span></div><div class="lbl">views</div></div>
+      <div class="stat2 rv zoom" style="--i:5"><div class="num"><span data-count="318">318</span></div><div class="lbl">colleagues kept in the loop</div></div>
+    </div>
+    <div class="below" style="grid-template-columns:1.2fr 1fr">
+      <div class="panel paper rv" style="--i:6">
+        <div class="cap mast">Themed editions</div>
+        <div class="chips2"><span class="chip2 rv" style="--i:7">IWD</span><span class="chip2 rv" style="--i:8">Starling Nest</span><span class="chip2 rv" style="--i:9">Neurodiversity in Women</span><span class="chip2 rv" style="--i:10">AI</span><span class="chip2 rv" style="--i:11">Women&rsquo;s Health</span><span class="chip2 rv" style="--i:12">And more</span></div>
+      </div>
+      <div class="panel paper rv" style="--i:7"><div class="cap mast">The monthly bulletin</div><p class="body2 drop" style="font-weight:400">Our curated monthly bulletin celebrates stories focused on <strong>women</strong> and <strong>underrepresented voices</strong>, in partnership with <strong>Women in Tech</strong> and <strong>United Abilities</strong>.</p></div>
+    </div>
+    <div class="morerow rv" style="--i:9"><a class="cta" href="https://starlingbank.atlassian.net/wiki/spaces/AO/pages/1339719779/The+NeWWs+With+Women" target="_blank" rel="noopener">View all editions &rarr;</a></div>
+  </div>
+</section>
+
+<!-- 6 awards -->
+<section class="n" id="awards" data-name="Awards">
+  <div class="inner awards-grid">
+    <div class="ahead">
+      <div class="atext">
+        <div class="kicker rv">Inaugural Group-wide</div>
+        <h2 class="rv" style="--i:1">With Women Awards</h2>
+      </div>
+      <div class="aside">
+        <p class="lead rv" style="--i:2">Led by Millie Norton, Nike Shoge, and Pierre-Antoine Duprat</p>
+      </div>
+    </div>
+    <div class="stage rv" style="--i:2">
+    <svg viewBox="0 0 1500 640" role="img" aria-label="A stage with four podiums scaled to the numbers: 106 nominations, 25 shortlisted, 12 judges and 5 winners" preserveAspectRatio="xMidYMid meet">
+      <rect width="1500" height="640" rx="28" fill="#000000" opacity=".32"/>
+      <rect x="300" y="0" width="900" height="342" fill="#A035D3"/>
+      <rect x="300" y="0" width="900" height="342" fill="#EDCEFC" opacity=".08"/>
+      <polygon points="230,0 370,0 400,540 210,540" fill="#EDCEFC" opacity=".13"/>
+      <polygon points="1130,0 1270,0 1290,540 1100,540" fill="#EDCEFC" opacity=".13"/>
+      <polygon points="470,0 590,0 605,342 455,342" fill="#EDCEFC" opacity=".16"/>
+      <polygon points="910,0 1030,0 1045,342 895,342" fill="#EDCEFC" opacity=".16"/>
+      <polygon points="0,640 250,342 1250,342 1500,640" fill="#EDCEFC" opacity=".07"/>
+      <polyline points="0,640 250,342 1250,342 1500,640" fill="none" stroke="#A035D3" stroke-width="2"/>
+      <g transform="translate(165 198)"><circle class="spk" style="animation-delay:0.00s;animation-duration:3.6s" r="3" fill="#EDCEFC"/></g><g transform="translate(330 66)"><circle class="spk" style="animation-delay:0.29s;animation-duration:3.6s" r="2.5" fill="#EDCEFC"/></g><g transform="translate(450 242)"><circle class="spk" style="animation-delay:0.58s;animation-duration:3.6s" r="2" fill="#EDCEFC"/></g><g transform="translate(1190 253)"><circle class="spk" style="animation-delay:0.87s;animation-duration:3.6s" r="3" fill="#EDCEFC"/></g><g transform="translate(1335 154)"><circle class="spk" style="animation-delay:1.16s;animation-duration:3.6s" r="2.5" fill="#EDCEFC"/></g><g transform="translate(700 126)"><circle class="spk" style="animation-delay:1.45s;animation-duration:3.6s" r="3" fill="#EDCEFC"/></g><g transform="translate(810 286)"><circle class="spk" style="animation-delay:1.74s;animation-duration:3.6s" r="2" fill="#EDCEFC"/></g><g transform="translate(1050 66)"><circle class="spk" style="animation-delay:2.03s;animation-duration:3.6s" r="2.5" fill="#EDCEFC"/></g><g transform="translate(90 120)"><circle class="spk" style="animation-delay:2.32s;animation-duration:3.6s" r="2.5" fill="#EDCEFC"/></g><g transform="translate(1440 150)"><circle class="spk" style="animation-delay:2.61s;animation-duration:3.6s" r="3" fill="#EDCEFC"/></g><g transform="translate(105 100)"><g class="spk" style="animation-delay:0.00s;animation-duration:3.2s"><path transform="scale(10)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(375 187)"><g class="spk" style="animation-delay:0.37s;animation-duration:3.2s"><path transform="scale(8)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(195 275)"><g class="spk" style="animation-delay:0.74s;animation-duration:3.2s"><path transform="scale(6)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(1355 77)"><g class="spk" style="animation-delay:1.11s;animation-duration:3.2s"><path transform="scale(11)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(1140 165)"><g class="spk" style="animation-delay:1.48s;animation-duration:3.2s"><path transform="scale(7)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(1415 253)"><g class="spk" style="animation-delay:1.85s;animation-duration:3.2s"><path transform="scale(7)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(510 77)"><g class="spk" style="animation-delay:2.22s;animation-duration:3.2s"><path transform="scale(14)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(980 100)"><g class="spk" style="animation-delay:2.59s;animation-duration:3.2s"><path transform="scale(10)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(750 66)"><g class="spk" style="animation-delay:2.96s;animation-duration:3.2s"><path transform="scale(20)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(645 187)"><g class="spk" style="animation-delay:3.33s;animation-duration:3.2s"><path transform="scale(9)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(860 209)"><g class="spk" style="animation-delay:3.70s;animation-duration:3.2s"><path transform="scale(7)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(1285 220)"><g class="spk" style="animation-delay:4.07s;animation-duration:3.2s"><path transform="scale(18)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(340 40)"><g class="spk" style="animation-delay:4.44s;animation-duration:3.2s"><path transform="scale(6)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(1170 60)"><g class="spk" style="animation-delay:4.81s;animation-duration:3.2s"><path transform="scale(8)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(430 300)"><g class="spk" style="animation-delay:5.18s;animation-duration:3.2s"><path transform="scale(7)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(1060 280)"><g class="spk" style="animation-delay:5.55s;animation-duration:3.2s"><path transform="scale(9)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(60 330)"><g class="spk" style="animation-delay:5.92s;animation-duration:3.2s"><path transform="scale(7)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(1450 360)"><g class="spk" style="animation-delay:6.29s;animation-duration:3.2s"><path transform="scale(6)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g>
+      <g class="ped" style="--i:0;--h:300">
+      <ellipse cx="260" cy="540" rx="100" ry="32" fill="#192852" stroke="#A035D3" stroke-width="2.5"/>
+      <ellipse cx="260" cy="550" rx="100" ry="32" fill="none" stroke="#A035D3" stroke-width="1.2" opacity=".6"/>
+      <rect x="178" y="504" width="164" height="32" fill="#A035D3"/>
+      <ellipse cx="260" cy="536" rx="82" ry="23" fill="#A035D3"/>
+      <ellipse cx="260" cy="504" rx="82" ry="23" fill="#EDCEFC" stroke="#FFFFFF" stroke-width="1.5"/>
+      <g class="cyl"><rect x="202" y="204" width="116" height="300" fill="#192852"/><rect x="202" y="204" width="116" height="300" fill="#EDCEFC" opacity=".14"/><line x1="202" y1="204" x2="202" y2="504" stroke="#A035D3" stroke-width="2.5"/><line x1="318" y1="204" x2="318" y2="504" stroke="#A035D3" stroke-width="2.5"/><ellipse cx="260" cy="504" rx="58" ry="17" fill="#2B3A66"/></g>
+      <g class="topd"><ellipse cx="260" cy="204" rx="58" ry="17" fill="#FFFFFF" stroke="#A035D3" stroke-width="3"/>
+      <text x="260" y="216" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="34" font-weight="900" fill="#192852"><tspan data-count="106" data-delay="900" data-dur="1100">106</tspan></text></g>
+      <text class="plabel" x="260" y="606" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="2" fill="#FFFFFF">NOMINATIONS</text>
+    </g><g class="ped" style="--i:1;--h:71">
+      <ellipse cx="590" cy="540" rx="100" ry="32" fill="#192852" stroke="#A035D3" stroke-width="2.5"/>
+      <ellipse cx="590" cy="550" rx="100" ry="32" fill="none" stroke="#A035D3" stroke-width="1.2" opacity=".6"/>
+      <rect x="508" y="504" width="164" height="32" fill="#A035D3"/>
+      <ellipse cx="590" cy="536" rx="82" ry="23" fill="#A035D3"/>
+      <ellipse cx="590" cy="504" rx="82" ry="23" fill="#EDCEFC" stroke="#FFFFFF" stroke-width="1.5"/>
+      <g class="cyl"><rect x="532" y="433" width="116" height="71" fill="#192852"/><rect x="532" y="433" width="116" height="71" fill="#EDCEFC" opacity=".14"/><line x1="532" y1="433" x2="532" y2="504" stroke="#A035D3" stroke-width="2.5"/><line x1="648" y1="433" x2="648" y2="504" stroke="#A035D3" stroke-width="2.5"/><ellipse cx="590" cy="504" rx="58" ry="17" fill="#2B3A66"/></g>
+      <g class="topd"><ellipse cx="590" cy="433" rx="58" ry="17" fill="#FFFFFF" stroke="#A035D3" stroke-width="3"/>
+      <text x="590" y="445" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="34" font-weight="900" fill="#192852"><tspan data-count="25" data-delay="1800" data-dur="1100">25</tspan></text></g>
+      <text class="plabel" x="590" y="606" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="2" fill="#FFFFFF">SHORTLISTED</text>
+    </g><g class="ped" style="--i:2;--h:34">
+      <ellipse cx="920" cy="540" rx="100" ry="32" fill="#192852" stroke="#A035D3" stroke-width="2.5"/>
+      <ellipse cx="920" cy="550" rx="100" ry="32" fill="none" stroke="#A035D3" stroke-width="1.2" opacity=".6"/>
+      <rect x="838" y="504" width="164" height="32" fill="#A035D3"/>
+      <ellipse cx="920" cy="536" rx="82" ry="23" fill="#A035D3"/>
+      <ellipse cx="920" cy="504" rx="82" ry="23" fill="#EDCEFC" stroke="#FFFFFF" stroke-width="1.5"/>
+      <g class="cyl"><rect x="862" y="470" width="116" height="34" fill="#192852"/><rect x="862" y="470" width="116" height="34" fill="#EDCEFC" opacity=".14"/><line x1="862" y1="470" x2="862" y2="504" stroke="#A035D3" stroke-width="2.5"/><line x1="978" y1="470" x2="978" y2="504" stroke="#A035D3" stroke-width="2.5"/><ellipse cx="920" cy="504" rx="58" ry="17" fill="#2B3A66"/></g>
+      <g class="topd"><ellipse cx="920" cy="470" rx="58" ry="17" fill="#FFFFFF" stroke="#A035D3" stroke-width="3"/>
+      <text x="920" y="482" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="34" font-weight="900" fill="#192852"><tspan data-count="12" data-delay="2700" data-dur="1100">12</tspan></text></g>
+      <text class="plabel" x="920" y="606" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="2" fill="#FFFFFF">JUDGES</text>
+    </g><g class="ped" style="--i:3;--h:20">
+      <ellipse cx="1250" cy="540" rx="100" ry="32" fill="#192852" stroke="#A035D3" stroke-width="2.5"/>
+      <ellipse cx="1250" cy="550" rx="100" ry="32" fill="none" stroke="#A035D3" stroke-width="1.2" opacity=".6"/>
+      <rect x="1168" y="504" width="164" height="32" fill="#A035D3"/>
+      <ellipse cx="1250" cy="536" rx="82" ry="23" fill="#A035D3"/>
+      <ellipse cx="1250" cy="504" rx="82" ry="23" fill="#EDCEFC" stroke="#FFFFFF" stroke-width="1.5"/>
+      <g class="cyl"><rect x="1192" y="484" width="116" height="20" fill="#192852"/><rect x="1192" y="484" width="116" height="20" fill="#EDCEFC" opacity=".14"/><line x1="1192" y1="484" x2="1192" y2="504" stroke="#A035D3" stroke-width="2.5"/><line x1="1308" y1="484" x2="1308" y2="504" stroke="#A035D3" stroke-width="2.5"/><ellipse cx="1250" cy="504" rx="58" ry="17" fill="#2B3A66"/></g>
+      <g class="topd"><ellipse cx="1250" cy="484" rx="58" ry="17" fill="#FFFFFF" stroke="#A035D3" stroke-width="3"/>
+      <text x="1250" y="496" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="34" font-weight="900" fill="#192852"><tspan data-count="5" data-delay="3600" data-dur="1100">5</tspan></text></g>
+      <text class="plabel" x="1250" y="606" text-anchor="middle" font-family="Helvetica Neue,Arial,sans-serif" font-size="26" font-weight="800" letter-spacing="2" fill="#FFFFFF">WINNERS</text>
+    </g>
+    </svg>
+    </div>
+    <ul class="legend"><li><strong>106</strong> nominations</li><li><strong>25</strong> shortlisted</li><li><strong>12</strong> judges</li><li><strong>5</strong> winners</li></ul>
+    <div class="astage-foot"><a class="cta" href="https://starlingbank.atlassian.net/wiki/spaces/ICC/blog/2668101809/With+Women+Awards+last+night+s+winners" target="_blank" rel="noopener">See the full results &rarr;</a></div>
+  </div>
+</section>
+
+<!-- 7 techno club -->
+<section class="n tech" data-name="The Techno Club">
+  <div class="orb" data-s=".06" style="width:min(40vw,440px);aspect-ratio:1;background:var(--p);right:-10vw;top:-10vw"></div>
+  <div class="inner">
+    <div class="kicker rv">The Techno Club</div>
+    <h2 class="rv xt" style="--i:1">Women in Tech, turned up</h2>
+    <ul class="list" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+      <li class="rv" style="--i:2">New Confluence space: <a class="link" href="https://starlingbank.atlassian.net/wiki/spaces/WIT/overview" target="_blank" rel="noopener">Women in Tech</a></li>
+      <li class="rv" style="--i:3">Responsible AI group launched in #tech-sustainable-ai-use</li>
+      <li class="rv" style="--i:4">Data Talks: 25+ technical speaker sessions across the data pipeline</li>
+      <li class="rv" style="--i:5">#no-silly-questions went bank-wide: <a class="link" href="https://starling.enterprise.slack.com/archives/C0AN73QB4Q5" target="_blank" rel="noopener">engineering</a>, <a class="link" href="https://starling.enterprise.slack.com/archives/C0B0FHJ4JGG" target="_blank" rel="noopener">security</a>, risk and <a class="link" href="https://starling.enterprise.slack.com/archives/C0ATJLPFD7F" target="_blank" rel="noopener">WPT</a></li>
+      <li class="rv" style="--i:6">WiT demos, Data Donut Time and coffee drop-ins in the London office</li>
+      <li class="rv" style="--i:7"><a class="link" href="https://drive.google.com/file/d/1dH1Lm0iWfyelG8O8m01PJct6zKjdwLdl/view" target="_blank" rel="noopener">WIT Social on 19 Nov</a> and the HuddleHive WIT Hackathon</li>
+      <li class="rv" style="--i:8">Primary school coding workshops with FutureCodeHers, plus STEM volunteering at the Science Museum</li>
+      <li class="rv" style="--i:9">WIT Book Club: 20 copies of 404: Women Not Found, sessions October to December</li>
+    </ul>
+  </div>
+</section>
+
+<!-- 8 pay -->
+<section class="l" data-name="Pay transparency">
+  <div class="inner">
+    <div class="kicker rv">Pay transparency</div>
+    <h2 class="rv" style="--i:1">Closing the gap</h2>
+    <p class="lead rv" style="--i:2">Share of the highest-paying roles</p>
+    <div class="split">
+      <div class="rv wipe" style="--i:3;width:32.5%;background:var(--p);color:var(--w)">32.5% women</div>
+      <div class="rv wipe" style="--i:4;width:67.5%;background:var(--n);color:var(--w)">67.5% men</div>
+    </div>
+    <p class="lead rv" style="--i:5;margin-bottom:-6px"><strong>Tech leadership</strong> gender split</p>
+    <div class="split">
+      <div class="rv wipe" style="--i:6;width:50%;background:var(--p);color:var(--w)">50% women</div>
+      <div class="rv wipe" style="--i:7;width:50%;background:var(--n);color:var(--w)">50% men</div>
+    </div>
+    <p class="lead rv" style="--i:8;max-width:none">Starling is ahead of industry peers on closing the gender pay gap. Next up: granular pay data by level and department, and targeted mentoring for mid-level women moving into senior roles.</p>
+  </div>
+</section>
+
+<!-- 9 spotlight -->
+<section class="p" data-name="Spotlight">
+  <div class="orb" data-s=".05" style="width:min(50vw,560px);aspect-ratio:1;background:var(--l);right:-14vw;bottom:-14vw"></div>
+  <div class="inner">
+    <div class="kicker rv">Year 2 Spotlight Series</div>
+    <h2 class="rv" style="--i:1">Meet the trailblazers</h2>
+    <p class="lead rv" style="--i:2">Launched on Ada Lovelace Day (13 Oct) after 21 nominations.</p>
+    <div class="chips">
+      <div class="chip rv" style="--i:3">Kirsten Barker <em>&middot; Analytics Engineer</em></div>
+      <div class="chip rv" style="--i:4">Kari Harding <em>&middot; Technical Risk &amp; Control Manager</em></div>
+      <div class="chip rv" style="--i:5">Issy Szemeti</div>
+      <div class="chip rv" style="--i:6">Chloe Jordan</div>
+      <div class="chip rv" style="--i:7">Anuradha Hall</div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 recognition -->
+<section class="n mainstage" id="recog" data-name="Recognition">
+  <svg class="stagebg" viewBox="0 0 2000 1118" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <rect width="2000" height="1118" fill="#192852"/>
+      <rect x="588" y="0" width="818" height="608" fill="#A035D3"/>
+      <polygon class="beam" points="787,0 1208,0 1272,608 722,608" fill="#EDCEFC" opacity=".22"/>
+      <polygon points="588,608 1406,608 2000,1118 0,1118" fill="#EDCEFC"/>
+      <circle cx="200" cy="224" r="5" fill="#EDCEFC"/><circle cx="473" cy="182" r="5" fill="#EDCEFC"/><circle cx="368" cy="266" r="5" fill="#EDCEFC"/><circle cx="117" cy="455" r="5" fill="#EDCEFC"/><circle cx="1500" cy="203" r="5" fill="#EDCEFC"/><circle cx="1899" cy="182" r="5" fill="#EDCEFC"/><circle cx="1773" cy="455" r="5" fill="#EDCEFC"/><circle cx="662" cy="371" r="5" fill="#EDCEFC"/><circle cx="1102" cy="371" r="5" fill="#EDCEFC"/><g transform="translate(284 140)"><path class="tw" style="--d:0.00s" d="M0 -22 Q4.84 -4.84 22 0 Q4.84 4.84 0 22 Q-4.84 4.84 -22 0 Q-4.84 -4.84 0 -22Z" fill="#fff" opacity="1"/></g><g transform="translate(158 328)"><path class="tw" style="--d:0.37s" d="M0 -16 Q3.52 -3.52 16 0 Q3.52 3.52 0 16 Q-3.52 3.52 -16 0 Q-3.52 -3.52 0 -16Z" fill="#fff" opacity="0.8"/></g><g transform="translate(410 455)"><path class="tw" style="--d:0.74s" d="M0 -24 Q5.28 -5.28 24 0 Q5.28 5.28 0 24 Q-5.28 5.28 -24 0 Q-5.28 -5.28 0 -24Z" fill="#fff" opacity="1"/></g><g transform="translate(1710 160)"><path class="tw" style="--d:1.11s" d="M0 -20 Q4.4 -4.4 20 0 Q4.4 4.4 0 20 Q-4.4 4.4 -20 0 Q-4.4 -4.4 0 -20Z" fill="#fff" opacity="1"/></g><g transform="translate(1584 372)"><path class="tw" style="--d:1.48s" d="M0 -24 Q5.28 -5.28 24 0 Q5.28 5.28 0 24 Q-5.28 5.28 -24 0 Q-5.28 -5.28 0 -24Z" fill="#fff" opacity="1"/></g><g transform="translate(1856 308)"><path class="tw" style="--d:1.85s" d="M0 -14 Q3.08 -3.08 14 0 Q3.08 3.08 0 14 Q-3.08 3.08 -14 0 Q-3.08 -3.08 0 -14Z" fill="#fff" opacity="0.8"/></g><g transform="translate(787 412)"><path class="tw" style="--d:3.70s" d="M0 -12 Q2.64 -2.64 12 0 Q2.64 2.64 0 12 Q-2.64 2.64 -12 0 Q-2.64 -2.64 0 -12Z" fill="#fff" opacity="0.8"/></g>
+      <ellipse cx="1000" cy="875" rx="463" ry="95" fill="#192852" stroke="#A035D3" stroke-width="5"/>
+      <rect x="537" y="875" width="926" height="38" fill="#192852"/>
+      <ellipse cx="1000" cy="915" rx="463" ry="95" fill="#192852" stroke="#A035D3" stroke-width="5"/>
+      <rect x="640" y="790" width="716" height="60" fill="#A035D3"/>
+      <ellipse cx="1000" cy="855" rx="358" ry="70" fill="#A035D3"/>
+      <ellipse cx="1000" cy="790" rx="358" ry="70" fill="#EDCEFC" stroke="#fff" stroke-width="4"/>
+      <rect x="745" y="705" width="504" height="55" fill="#192852"/>
+      <ellipse cx="1000" cy="760" rx="252" ry="62" fill="#192852"/>
+      <ellipse id="stageTop" cx="1000" cy="705" rx="252" ry="52" fill="#fff" stroke="#A035D3" stroke-width="5"/>
+    </svg>
+  <div class="inner">
+    <div class="kicker rv">External recognition</div>
+    <h2 class="rv" style="--i:1">Main stage moments</h2>
+  </div>
+  <div class="spot" id="spot" aria-live="polite">
+    <div class="scard" id="scard"><b class="t" id="scT"></b><p id="scP"></p></div>
+  </div>
+  <div class="stagectl">
+    <span class="sdots" id="sdots"><i></i><i></i><i></i><i></i></span>
+    <button type="button" class="snext" id="snext">Take the stage &rarr;</button>
+  </div>
+</section>
+
+<!-- 11 2027 -->
+<section class="n look" id="look" data-name="2027">
+  <div class="orb" data-s=".05" style="width:min(40vw,440px);aspect-ratio:1;background:var(--p);right:-12vw;bottom:-12vw"></div>
+  <div class="inner">
+    <div class="kicker rv">Looking ahead</div>
+    <h1 class="rv zoom" style="--i:1">The road to 2027</h1>
+    <div class="road">
+      <div class="rline"><i></i></div>
+      <div class="stops">
+      <button type="button" class="stop rv on" style="--i:3" data-i="0"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span class="ltag">March</span><b>International Women&rsquo;s Month</b></button>
+      <button type="button" class="stop rv" style="--i:4" data-i="1"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.3c3 0 6 1.4 6 5"/></svg></span><span class="ltag">March</span><b>Mentorship 2027</b></button>
+      <button type="button" class="stop rv" style="--i:5" data-i="2"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/><path d="M12 3v4M16 10l4-1M14.5 15l2.5 4M9.5 15L7 19M8 10L4 9"/></svg></span><span class="ltag">Countdown</span><b>World Cup 100-day countdown</b></button>
+      <button type="button" class="stop rv" style="--i:6" data-i="3"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></svg></span><span class="ltag">Sponsorship</span><b>WIT 2027 sponsorship scoping</b></button>
+      <button type="button" class="stop rv" style="--i:7" data-i="4"><span class="node"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M8 13v-2M11 13V8M14 13v-3"/></svg></span><span class="ltag">Ada Lovelace Report</span><b>Q1 to mid-year report in practice</b></button>
+      </div>
+    </div>
+    <div class="detail rv" style="--i:8"><p id="detP"></p><div class="lchips" id="detC"></div></div>
+  </div>
+</section>
+
+<!-- 12 thanks -->
+<section class="p" id="thanks" data-name="Thank you">
+  <div class="orb" data-s=".06" style="width:min(60vw,700px);aspect-ratio:1;background:var(--n);right:-20vw;bottom:-24vw"></div>
+  <div class="orb" data-s="-.04" style="width:min(26vw,300px);aspect-ratio:1;background:var(--l);left:-6vw;top:-6vw"></div>
+  <div class="inner">
+    <img class="logo rv" src="assets/logo-pill.png" alt="With Women">
+    <h1 class="rv" id="thanksH" style="--i:1">Thank you for a brilliant 2026</h1>
+    <p class="lead rv" style="--i:2">Join the conversation on Slack</p>
+    <a class="cta rv zoom" style="--i:3" href="https://starling.enterprise.slack.com/archives/C0558MW3H1R" target="_blank" rel="noopener">#with-women &rarr;</a>
+  </div>
+</section>
+
+<script>
+(function(){
+  var secs=[].slice.call(document.querySelectorAll('section'));
+  var q=location.search;
+  if(q.indexOf("static")>-1)document.body.classList.add("static");
+  var only=q.match(/[?&]only=(\d+)/);if(only){secs.forEach(function(s,i){if(i!==+only[1]-1)s.style.display="none"})}
+  // dots
+  var dots=document.getElementById('dots');
+  secs.forEach(function(s,i){var a=document.createElement('a');a.href='#';a.title=s.dataset.name;a.setAttribute('aria-label',s.dataset.name);a.onclick=function(e){e.preventDefault();s.scrollIntoView({behavior:'smooth'})};dots.appendChild(a)});
+  var da=[].slice.call(dots.children);
+  // count-up
+  function count(el){
+    var to=+el.dataset.count,suf=el.dataset.suffix||'',comma=el.dataset.comma,t0=null,dur=+el.dataset.dur||1400;
+    if(window.matchMedia("(prefers-reduced-motion:reduce)").matches||document.body.classList.contains("static"))return;
+    function f(ts){t0=t0||ts;var p=Math.min((ts-t0)/dur,1),e=1-Math.pow(1-p,3),v=Math.round(to*e);el.textContent=(comma?v.toLocaleString('en-GB'):v)+suf;if(p<1)requestAnimationFrame(f)}
+    setTimeout(function(){requestAnimationFrame(f)},+el.dataset.delay||0);
+  }
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(e.isIntersecting){
+      e.target.classList.add('in');
+      if(e.target.id==='awards'&&!e.target.dataset.shone&&!reduceM){e.target.dataset.shone=1;setTimeout(function(){e.target.classList.add('shine');setTimeout(function(){e.target.classList.remove('shine');e.target.dataset.shineDone=1},2900)},3600)}
+      if(e.target.id==='thanks'&&!e.target.dataset.party&&!reduceM){e.target.dataset.party=1;setTimeout(function(){titleParty(document.getElementById('thanksH'))},900)}
+      if(e.target.id==='nest'&&!e.target.dataset.party&&!reduceM){e.target.dataset.party=1;setTimeout(function(){party(document.getElementById('bday'))},1450)}
+      e.target.querySelectorAll('[data-count]').forEach(function(c){var t=c.closest('.tile'),n4=document.getElementById('nums');if(t&&n4.classList.contains('n-gift')&&!t.classList.contains('opened'))return;if(!c.dataset.done){c.dataset.done=1;count(c)}});
+      var i=secs.indexOf(e.target);da.forEach(function(d,j){d.classList.toggle('on',j===i)});
+    }})},{threshold:.35});
+  secs.forEach(function(s){io.observe(s)});
+
+  // ---- By the numbers: gifts that unwrap, then flip for detail ----
+  var nums=document.getElementById('nums'),tiles=[].slice.call(nums.querySelectorAll('.tile')),reduceM=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function burst(t){
+    if(reduceM||!t.animate)return;
+    var cols=['#A035D3','#EDCEFC','#FFFFFF','#192852'];
+    for(var i=0;i<18;i++){var c=document.createElement('span');c.className='confetti';c.style.background=cols[i%4];t.appendChild(c);
+      var a=Math.random()*Math.PI*2,d=70+Math.random()*120,x=Math.cos(a)*d,y=Math.sin(a)*d-30;
+      var an=c.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:'translate('+x+'px,'+(y+90)+'px) rotate('+(Math.random()*720-360)+'deg)',opacity:0}],{duration:900+Math.random()*500,easing:'cubic-bezier(.2,.7,.3,1)'});
+      an.onfinish=(function(el){return function(){el.remove()}})(c);}
+  }
+  function party(t){
+    if(!t||!t.animate)return;
+    var cols=['#FFFFFF','#EDCEFC','#192852','#FFFFFF','#EDCEFC','#A035D3'];
+    function wave(n,spread,lift){
+      for(var i=0;i<n;i++){var c=document.createElement('span');c.className='confetti';
+        var w=6+Math.random()*8;c.style.width=w+'px';c.style.height=(w*(Math.random()<.5?1:.55))+'px';
+        c.style.borderRadius=Math.random()<.4?'50%':'2px';c.style.background=cols[i%cols.length];c.style.left=(25+Math.random()*50)+'%';t.appendChild(c);
+        var a=-Math.PI/2+(Math.random()-.5)*spread,d=140+Math.random()*lift,x=Math.cos(a)*d,y=Math.sin(a)*d;
+        var an=c.animate([{transform:'translate(0,0) rotate(0)',opacity:1,offset:0},{transform:'translate('+x+'px,'+y+'px) rotate('+(Math.random()*360)+'deg)',opacity:1,offset:.45},{transform:'translate('+(x*1.25)+'px,'+(y+260)+'px) rotate('+(Math.random()*900-450)+'deg)',opacity:0,offset:1}],{duration:1700+Math.random()*900,easing:'cubic-bezier(.2,.6,.3,1)'});
+        an.onfinish=(function(el){return function(){el.remove()}})(c);}
+    }
+    t.animate([{transform:'scale(1)'},{transform:'scale(1.07)'},{transform:'scale(1)'}],{duration:450,easing:'ease-out'});
+    wave(40,Math.PI*1.1,200);setTimeout(function(){wave(30,Math.PI*1.4,150)},350);
+  }
+  (function(){var b=document.getElementById('bday'),last=0;if(!b)return;
+    function go(){var n=Date.now();if(n-last<2500)return;last=n;party(b)}
+    b.addEventListener('mouseenter',go);b.addEventListener('click',go);
+    var o=party;party=function(t){last=Date.now();o(t)};})();
+  function titleParty(h){
+    if(!h||!h.animate||reduceM)return;
+    var cols=['#FFFFFF','#EDCEFC','#192852','#FFFFFF','#EDCEFC'],N=110,rx0=Math.min(h.offsetWidth,innerWidth)*.62,ry0=h.offsetHeight*.78;
+    for(var i=0;i<N;i++){var c=document.createElement('span');c.className='confetti';
+      var w=6+Math.random()*9;c.style.width=w+'px';c.style.height=w*(Math.random()<.5?1:.55)+'px';c.style.borderRadius=Math.random()<.4?'50%':'2px';
+      c.style.background=cols[i%cols.length];c.style.left='50%';c.style.top='50%';h.appendChild(c);
+      var ring=i%3,a=(i/N)*Math.PI*2+(Math.random()-.5)*.12,k=(ring===0?1:ring===1?1.22:1.46)+Math.random()*.1,x=Math.cos(a)*rx0*k,y=Math.sin(a)*ry0*k;
+      var an=c.animate([{transform:'translate(0,0) scale(.4) rotate(0)',opacity:1,offset:0},{transform:'translate('+x+'px,'+y+'px) scale(1) rotate('+(Math.random()*540-270)+'deg)',opacity:1,offset:.55},{transform:'translate('+x*1.08+'px,'+(y+90)+'px) scale(.8) rotate('+(Math.random()*720-360)+'deg)',opacity:0,offset:1}],{duration:1500+Math.random()*700,easing:'cubic-bezier(.1,.7,.3,1)'});
+      an.onfinish=(function(el){return function(){el.remove()}})(c)}
+  }
+  (function(){var h=document.getElementById('thanksH'),last=0;if(!h)return;h.addEventListener('mouseenter',function(){var n=Date.now();if(n-last<2500)return;last=n;titleParty(h)})})();
+  (function(){var aw=document.getElementById('awards'),st=aw&&aw.querySelector('.stage'),busy=false;if(!st)return;
+    st.addEventListener('mouseenter',function(){if(busy||reduceM||!aw.dataset.shineDone)return;busy=true;aw.classList.add('shine');setTimeout(function(){aw.classList.remove('shine');busy=false},2900)})})();
+  function openGift(t){
+    if(t.classList.contains('opened'))return;
+    t.classList.add('opened');burst(t);
+    [].slice.call(t.querySelectorAll('[data-count]')).forEach(function(c){c.dataset.done=1;count(c)});
+  }
+  function act(t){if(!t.classList.contains('opened'))openGift(t)}
+  tiles.forEach(function(t){
+    t.setAttribute('role','button');t.setAttribute('tabindex','0');
+    t.addEventListener('click',function(){act(t)});
+    t.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();act(t)}});
+  });
+  document.getElementById('unwrapAll').addEventListener('click',function(){tiles.forEach(function(t,i){setTimeout(function(){openGift(t)},i*160)})});
+  var st=(q.match(/[?&]state=(\d)/)||[])[1];
+  if(st)tiles.forEach(function(t){t.classList.add('opened')});
+  // ---- Main stage: points appear one by one, centre stage ----
+  (function(){
+    var sec=document.getElementById('recog');if(!sec)return;
+    var pts=[['Winner','TechWomen100 Awards 2026: Company Award for Best Employee Network.'],['Finalist','European Diversity Awards 2026: Outstanding Women\u2019s Network.'],['Fireside chat','Board Chair Colin Bell hosted Monica Risam for an all-bank talk on active allyship and network investment.'],['Always-open collabs','<a class="link" href="https://starling.enterprise.slack.com/archives/C015LV7SMMW" target="_blank" rel="noopener">#embrace</a> Black History Month interviews and <a class="link" href="https://starling.enterprise.slack.com/archives/C02EUPNJU9J" target="_blank" rel="noopener">#mental-health-positive</a> Movember podcasts.']];
+    var card=document.getElementById('scard'),T=document.getElementById('scT'),P=document.getElementById('scP'),btn=document.getElementById('snext'),dots=[].slice.call(document.querySelectorAll('#sdots i')),idx=-1;
+    function show(i){
+      T.textContent=pts[i][0];P.innerHTML=pts[i][1];sec.classList.add('lit','started');
+      dots.forEach(function(d,j){d.classList.toggle('on',j===i)});
+      btn.innerHTML=i<pts.length-1?'Next &rarr;':'Replay &#8635;';
+      if(card.animate&&!reduceM&&q.indexOf('static')<0){card.animate([{opacity:0,transform:'translateY(60px) scale(.8)'},{opacity:1,transform:'translateY(0) scale(1.04)',offset:.7},{opacity:1,transform:'none'}],{duration:700,easing:'cubic-bezier(.2,.8,.3,1)',fill:'forwards'});spark()}
+      else{card.style.opacity=1;card.style.transform='none'}
+    }
+    function spark(){
+      var cols=['#A035D3','#EDCEFC','#FFFFFF','#192852'],spot=document.getElementById('spot');
+      for(var i=0;i<16;i++){var c=document.createElement('span');c.className='confetti';c.style.background=cols[i%4];c.style.top='100%';spot.appendChild(c);
+        var a=-Math.PI/2+(Math.random()-.5)*2.4,d=60+Math.random()*140;
+        var an=c.animate([{transform:'translate(0,0)',opacity:1},{transform:'translate('+Math.cos(a)*d+'px,'+Math.sin(a)*d+'px) rotate('+(Math.random()*500)+'deg)',opacity:0}],{duration:900+Math.random()*500,easing:'cubic-bezier(.2,.7,.3,1)'});
+        an.onfinish=(function(el){return function(){el.remove()}})(c)}
+    }
+    function next(){idx=(idx+1)%pts.length;show(idx)}
+    sec.addEventListener('click',function(e){if(e.target.closest('a,.scard'))return;next()});
+    sec.setAttribute('tabindex','0');sec.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();next()}});
+    if(q.indexOf('static')>-1){idx=0;show(0)}
+  })();
+  // ---- Looking ahead: road stops ----
+  (function(){
+    var D=[['A month-long IWD under the theme \u201cProgress Parity: How Much Longer?\u201d',[]],['Back in March, so complete your current programme by then.',[]],['Football parity campaigns and IWD technical hackathons.',[]],['Scoping support for:',['Codebar','Coding Black Females','She Bytes Back','Empower Women in Tech','Women in Data','Next Tech Girls','FutureCodeHers']],['Our internal review, inspired by the 2025 Lovelace report on the progression of women in tech, is underway. A survey will launch in Q1, followed by our findings and next actions by mid-year.',[]]];
+    var stops=[].slice.call(document.querySelectorAll('.stop')),P=document.getElementById('detP'),C=document.getElementById('detC'),box=P&&P.parentNode,timer;
+    if(!P)return;
+    function pick(i){
+      stops.forEach(function(s,j){s.classList.toggle('on',j===i)});
+      P.textContent=D[i][0];C.innerHTML='';D[i][1].forEach(function(o){var e=document.createElement('span');e.textContent=o;C.appendChild(e)});
+      if(box.animate&&!reduceM&&q.indexOf('static')<0)box.animate([{opacity:.3,transform:'translateY(10px)'},{opacity:1,transform:'none'}],{duration:350,easing:'ease-out'});
+    }
+    stops.forEach(function(s,i){s.addEventListener('click',function(){clearInterval(timer);pick(i)});s.addEventListener('mouseenter',function(){clearInterval(timer);pick(i)})});
+    pick(0);
+  })();
+  // progress + parallax
+  var prog=document.getElementById('prog'),orbs=[].slice.call(document.querySelectorAll('.orb'));
+  var reduce=window.matchMedia('(prefers-reduced-motion:reduce)').matches,tick=false;
+  function upd(){
+    var h=document.documentElement.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';
+    if(!reduce)orbs.forEach(function(o){var r=o.parentNode.getBoundingClientRect();o.style.transform='translateY('+(r.top*(+o.dataset.s||0))+'px)'});
+    tick=false;
+  }
+  addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+  upd();
+})();
+</script>
+</body>
+</html>

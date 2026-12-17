@@ -22,7 +22,7 @@ let html = readFileSync('src/index.html', 'utf8');
 
 // Inline local assets so images are encrypted too.
 const mime = { png: 'image/png', jpg: 'image/jpeg', jpeg: 'image/jpeg', svg: 'image/svg+xml', gif: 'image/gif', webp: 'image/webp' };
-html = html.replace(/(["'(])(assets\/[^"')]+\.(png|jpe?g|svg|gif|webp))(["')])/gi, (m, a, path, ext, b) => {
+html = html.replace(/(\\?["'(])(assets\/[^"')\\]+\.(png|jpe?g|svg|gif|webp))(\\?["')])/gi, (m, a, path, ext, b) => {
   const data = readFileSync(`src/${path}`).toString('base64');
   return `${a}data:${mime[ext.toLowerCase()]};base64,${data}${b}`;
 });

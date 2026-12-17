@@ -150,8 +150,9 @@ a.linkstat:hover .pillink{background:var(--n)}
 /* ---- Techno Club slide ---- */
 .tech h2.xt{font-size:clamp(34px,5.2vw,76px);font-style:italic;font-weight:900;letter-spacing:-.025em;line-height:1.05;padding-bottom:.12em;text-shadow:0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3,0 0 0 #A035D3;transition:text-shadow 1.1s cubic-bezier(.2,.7,.2,1) .5s,opacity .8s,transform .8s}
 .tech.in h2.xt,.static .tech h2.xt{text-shadow:0.0085em 0.0085em 0 #A035D3,0.0170em 0.0170em 0 #A035D3,0.0255em 0.0255em 0 #A035D3,0.0340em 0.0340em 0 #A035D3,0.0425em 0.0425em 0 #A035D3,0.0510em 0.0510em 0 #A035D3,0.0595em 0.0595em 0 #A035D3,0.0680em 0.0680em 0 #A035D3,0.0765em 0.0765em 0 #A035D3,0.0850em 0.0850em 0 #A035D3}
-.tech ul.list{counter-reset:t;gap:14px}
-.tech ul.list li{padding:18px 22px;background:rgba(237,206,252,.1);border:1.5px solid rgba(237,206,252,.28);border-radius:20px;transition:background .25s,border-color .25s,box-shadow .25s}
+.tech ul.list{counter-reset:t;gap:18px}
+.tech ul.list li:last-child:nth-child(odd){grid-column:1/-1}
+.tech ul.list li{padding:18px 24px;font-size:clamp(16px,1.7vw,22px);background:rgba(237,206,252,.1);border:1.5px solid rgba(237,206,252,.28);border-radius:20px;transition:background .25s,border-color .25s,box-shadow .25s}
 .tech ul.list li:hover{background:rgba(160,53,211,.28);border-color:var(--l);box-shadow:0 0 28px rgba(160,53,211,.45)}
 .tech ul.list li.rv{opacity:0;transform:translateX(-90px) rotate(-3deg) scale(.94);transition:opacity .6s ease,transform .9s cubic-bezier(.2,1.2,.3,1),background .25s,border-color .25s,box-shadow .25s;transition-delay:calc(var(--i,0)*120ms),calc(var(--i,0)*120ms),0s,0s,0s}
 .tech ul.list li.rv:nth-child(even){transform:translateX(90px) rotate(3deg) scale(.94)}
@@ -172,11 +173,15 @@ section.tech ul.list li:nth-child(even):before{background:var(--l);color:var(--n
 .mainstage.lit #stageTop{fill:#fff;filter:drop-shadow(0 0 26px #fff)}
 .mainstage .inner{align-self:flex-start;pointer-events:none;align-items:center;text-align:center}
 .mainstage h2{font-size:clamp(30px,4.2vw,60px)}
-.spot{position:absolute;left:50%;bottom:51%;transform:translateX(-50%);width:min(560px,86vw);z-index:2;pointer-events:none}
+.spot{position:absolute;left:50%;bottom:51%;transform:translateX(-50%);width:min(720px,90vw);z-index:2;pointer-events:none}
 .scard{pointer-events:auto;cursor:default;background:#fff;color:var(--n);border-radius:28px;padding:clamp(20px,2.4vw,32px);box-shadow:0 24px 60px rgba(25,40,82,.45);opacity:0;transform:translateY(40px) scale(.85);text-align:center}
 .scard b.t{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--p);margin-bottom:8px}
 .scard a.link{color:var(--p)}
-.scard p{font-size:clamp(17px,1.8vw,22px);line-height:1.4;font-weight:600}
+.scard p{font-size:clamp(16px,1.55vw,20px);line-height:1.4;font-weight:500}
+.scard .ev{display:block;color:var(--p);font-size:1.2em;font-weight:900;letter-spacing:-.01em;margin-bottom:6px}
+.scard .hl{font-weight:800;color:var(--p)}
+.scard .ln{display:block}.scard .ln+.ln{margin-top:10px}
+@media (max-height:780px){.scard{padding:14px 22px}.scard p{font-size:15px;line-height:1.35}.scard .ev{font-size:1.1em;margin-bottom:3px}.scard b.t{margin-bottom:5px}.scard .ln+.ln{margin-top:6px}}
 .stagectl{position:absolute;right:clamp(24px,6vw,96px);bottom:clamp(20px,5vh,48px);z-index:3;display:flex;align-items:center;gap:16px}
 .sdots{display:flex;gap:8px}.sdots i{width:10px;height:10px;border-radius:50%;background:rgba(25,40,82,.25);transition:background .3s,transform .3s}
 .sdots i.on{background:var(--p);transform:scale(1.3)}
@@ -287,6 +292,10 @@ section.tech ul.list li:nth-child(even):before{background:var(--l);color:var(--n
 .n-gift .unwrapall:hover{background:var(--l);color:var(--n)}
 .inl{color:inherit;text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
 #nest .panel .cap{line-height:1.9;margin-bottom:6px}
+#nest .inner{gap:clamp(12px,2vh,20px)}
+#nest .panel{padding:clamp(18px,2vw,26px);gap:11px}
+#nest .body2{font-size:clamp(16px,1.5vw,20px);line-height:1.5}
+#nest .chip2{padding:10px 19px;font-size:clamp(14px,1.28vw,18px)}
 .inl:hover{color:var(--l)}
 .bday{position:relative;overflow:visible;cursor:pointer}
 .bday .confetti{left:50%;top:30%;z-index:5}
@@ -303,6 +312,7 @@ ul.list{list-style:none;display:grid;gap:16px}
 ul.list li{position:relative;padding-left:46px;font-size:clamp(16px,1.7vw,21px);line-height:1.4;font-weight:600}
 ul.list li:before{content:"";position:absolute;left:0;top:.2em;width:24px;height:24px;border-radius:50%;background:var(--p)}
 .n ul.list li:before,.p ul.list li:before{background:var(--l)}
+.starfield{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 .chips{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .chip{background:var(--w);color:var(--n);border-radius:40px;padding:14px 30px;font-weight:800;font-size:clamp(16px,1.8vw,22px)}
 .chip em{font-style:normal;color:var(--p);font-weight:700}
@@ -329,6 +339,43 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
 .in .rv,.static .rv{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.shine .spk{animation:none !important}.astage-foot .cta{opacity:1;transform:none;pointer-events:auto;transition:none}.ped,.topd{opacity:1;transform:none;transition:none}.cyl{transform:none;transition:none}.spk{animation:none}.rv,.rv.wipe{opacity:1;transform:none;transition:none}.hint,.badge img{animation:none}html{scroll-behavior:auto}}
 @media (max-width:700px){.dots{display:none}}
+
+section[data-name="Spotlight"] .chips{position:relative}
+section[data-name="Spotlight"] .chip{animation:chipglow 7s ease-in-out infinite}
+section[data-name="Spotlight"] .chip:nth-child(1){animation-delay:0s}section[data-name="Spotlight"] .chip:nth-child(2){animation-delay:1.2s}section[data-name="Spotlight"] .chip:nth-child(3){animation-delay:2.4s}section[data-name="Spotlight"] .chip:nth-child(4){animation-delay:3.6s}section[data-name="Spotlight"] .chip:nth-child(5){animation-delay:4.8s}
+@keyframes chipglow{0%,22%,100%{box-shadow:none;transform:none}6%,16%{box-shadow:0 0 0 3px var(--l),0 0 34px 6px rgba(237,206,252,.85);transform:translateX(10px) scale(1.03)}}
+section[data-name="Spotlight"] .beam{position:absolute;left:0;top:0;width:100%;height:100%;z-index:0;pointer-events:none;background:linear-gradient(100deg,transparent 18%,rgba(237,206,252,.16) 30%,rgba(237,206,252,.05) 52%,transparent 66%);clip-path:polygon(0 0,70% 0,100% 100%,30% 100%);animation:beamsweep 7s ease-in-out infinite;transform-origin:top left}
+@keyframes beamsweep{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(7deg)}}
+@media (prefers-reduced-motion:reduce){section[data-name="Spotlight"] .chip,section[data-name="Spotlight"] .beam{animation:none}}
+section[data-name="Spotlight"] .shoot{position:absolute;z-index:0;pointer-events:none;width:180px;height:2px;border-radius:2px;background:linear-gradient(90deg,rgba(255,255,255,0),#fff);opacity:0;transform:rotate(30deg);animation:shoot 7s ease-in infinite}
+section[data-name="Spotlight"] .shoot::after{content:"";position:absolute;right:-2px;top:-3px;width:8px;height:8px;border-radius:50%;background:#fff;box-shadow:0 0 12px 4px rgba(255,255,255,.8)}
+@keyframes shoot{0%{opacity:0;translate:0 0}3%{opacity:1}18%{opacity:0;translate:420px 242px}100%{opacity:0;translate:420px 242px}}
+@media (prefers-reduced-motion:reduce){section[data-name="Spotlight"] .shoot{animation:none}}
+
+.tech ul.list li.ico{display:flex;align-items:center;gap:16px}
+.tech .ic{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(237,206,252,.16);color:var(--l)}
+.tech .ic svg{width:24px;height:24px}
+.tech.p .ic{background:rgba(255,255,255,.2);color:#fff}
+.tech .ic.stat{width:auto;min-width:58px;padding:0 14px;border-radius:23px;background:var(--p);color:#fff;font-weight:900;font-size:.95em;letter-spacing:-.01em;white-space:nowrap}
+.tech.p .ic.stat{background:var(--n)}
+.scard{position:relative}
+.scard .trophy{position:absolute;right:-22px;top:-58px;width:92px;transform:rotate(8deg);filter:drop-shadow(0 10px 14px rgba(25,40,82,.45));pointer-events:none}
+.scard .mo{position:absolute;right:-26px;top:-34px;width:120px;transform:rotate(10deg);filter:drop-shadow(0 8px 12px rgba(25,40,82,.4));pointer-events:none}
+.sticky{position:absolute;right:-6%;top:8%;z-index:2;background:var(--l);color:var(--n);padding:18px 24px 22px;font:700 clamp(22px,2.6vw,36px)/1.1 "Caveat","Bradley Hand","Segoe Print","Comic Sans MS",cursive;transform:rotate(-5deg);box-shadow:0 14px 28px rgba(25,40,82,.35);border-radius:3px 3px 3px 22px;text-align:center}
+.sticky::before{content:"";position:absolute;left:50%;top:-12px;width:64px;height:22px;margin-left:-32px;background:rgba(255,255,255,.55);transform:rotate(3deg)}
+@media (max-width:760px){.sticky{position:relative;right:auto;top:auto;align-self:flex-start}}
+.tech .term{font:600 clamp(14px,1.3vw,18px)/1.2 "SFMono-Regular",Menlo,Consolas,"Courier New",monospace;color:var(--l);display:flex;align-items:center;gap:.6em;margin-top:calc(-1 * clamp(6px,1.2vh,14px))}
+.tech .term .pr{color:#fff;font-weight:800}
+.tech .term .fl{color:#fff}
+.tech .term .cur{display:inline-block;width:.6em;height:1.1em;background:var(--l);animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.tstats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tstats .ts{background:var(--p);color:#fff;border-radius:20px;padding:14px 22px;display:flex;align-items:center;gap:16px}
+.tstats .ts b{font-size:clamp(34px,4vw,54px);font-weight:900;letter-spacing:-.03em;line-height:1;color:var(--l)}
+.tstats .ts span{font-size:clamp(14px,1.3vw,18px);font-weight:600;line-height:1.3}
+@media (min-width:761px){.tech.p ul.list{gap:14px}}
+@media (max-width:760px){.tstats{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.tech .term .cur{animation:none}}
 </style>
 </head>
 <body>
@@ -374,11 +421,12 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
   <div class="orb" data-s=".05" style="width:min(60vw,620px);aspect-ratio:1;background:var(--n);left:-18vw;bottom:-22vw"></div>
   <div class="orb" data-s="-.05" style="width:min(36vw,420px);aspect-ratio:1;background:var(--l);right:-8vw;bottom:8vh"></div>
   <div class="inner">
+    <div class="sticky rv" style="--i:5" aria-hidden="true">and we’re not done yet!</div>
     <div class="kicker rv">Our community</div>
     <div class="big rv zoom" style="--i:1"><span data-count="1000" data-suffix="+" data-comma="1">1,000+</span></div>
     <h2 class="rv" style="--i:2">active members across Starling Group</h2>
-    <p class="lead rv" style="--i:3">That's 30% of the company, and we're not done yet.</p>
-    <div class="card on-w rv" style="--i:4;max-width:560px"><b class="t">Call to action</b><p>Invite your colleagues to join the conversation in Slack: <a class="link" style="color:var(--p)" href="https://starling.enterprise.slack.com/archives/C0558MW3H1R" target="_blank" rel="noopener">#with-women</a></p></div>
+    <p class="lead rv" style="--i:3">That's 30% of the company!</p>
+    <div class="card on-w rv" style="--i:4;max-width:560px"><b class="t">Call to action</b><p>Help us reach our next milestone! Invite your colleagues to join the conversation in Slack: <a class="link" style="color:var(--p)" href="https://starling.enterprise.slack.com/archives/C0558MW3H1R" target="_blank" rel="noopener">#with-women</a></p></div>
   </div>
 </section>
 
@@ -392,7 +440,7 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
       <div class="tile on-l rv zoom" style="--i:3"><div class="flip"><div class="face front"><div class="num"><span data-count="106">106</span></div><span class="lbl">nominations to the inaugural With Women Awards</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
       <div class="tile on-w rv zoom" style="--i:4"><div class="flip"><div class="face front"><div class="num"><span data-count="124">124</span>+</div><span class="lbl">colleagues supported Starling Nest in its 1st year</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
       <div class="tile on-l rv zoom" style="--i:5"><div class="flip"><div class="face front"><div class="num"><span data-count="21">21</span></div><span class="lbl">Unsung Women nominations for the Women in Tech Spotlight Series</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
-      <div class="tile on-p rv zoom" style="--i:6"><div class="flip"><div class="face front"><div class="num"><span data-count="318">318</span></div><span class="lbl">colleagues kept up to date on women's news through The NeWWs</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
+      <div class="tile on-p rv zoom" style="--i:6"><div class="flip"><div class="face front"><div class="num"><span data-count="318">318</span></div><span class="lbl">colleagues stayed up to date on Women&rsquo;s news through The NeWWs this year</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
       <div class="tile on-w rv zoom" style="--i:7"><div class="flip"><div class="face front"><div class="num"><span data-count="30">30</span>+</div><span class="lbl">readers joined the book club, reading <em>The Women</em> by Kristin Hannah</span></div></div><div class="wrap" aria-hidden="true"><div class="gbody"></div><div class="rib v"></div><div class="rib h"></div><div class="bow"><i></i><i></i></div><span class="gtxt">Tap to unwrap</span></div></div>
     </div>
     <button class="unwrapall" id="unwrapAll" type="button">Unwrap all</button>
@@ -420,17 +468,24 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
 <!-- 5b nest -->
 <section class="p" id="nest" data-name="Starling Nest">
   <div class="inner">
-    <div class="kicker rv">New initiatives, on-repeat</div>
+    <div class="kicker rv">Family &amp; Caring Network</div>
     <h2 class="rv" style="--i:1">Starling Nest</h2>
-    <div class="subt rv" style="--i:2">Family &amp; Caring Network</div>
     <p class="hled rv" style="--i:3">Led by <strong>Kari Harding</strong></p>
-    <div class="below" style="grid-template-columns:1fr 1.35fr 1fr">
+    <div class="below" style="grid-template-columns:1fr 1.9fr 1fr">
       <div class="stat2 rv zoom bday" id="bday" style="--i:4;justify-content:center"><div class="num"><span data-count="124">124</span>+</div><div class="lbl">members as Nest celebrated its <strong>1st birthday</strong></div></div>
       <div class="panel rv" style="--i:5">
+        <div class="cap">Parenting facilities at Engine</div>
+        <p class="body2">Advocated for improved facilities and secured <strong>immediate commitments</strong> for:</p>
+        <div class="chips2"><span class="chip2 rv" style="--i:8">New breastfeeding fridge</span><span class="chip2 rv" style="--i:9">Quotes for a thumb-turn door lock</span><span class="chip2 rv" style="--i:10">Enhanced privacy frosting</span></div>
+        <p class="body2">Led by <strong>Tessa Hassmann</strong> and <strong>Amber Stevenson</strong></p>
+      </div>
+      <div class="panel rv" style="--i:6"><p class="body2" style="font-weight:500">Established <strong>manager checklists</strong> and <strong>returner frameworks</strong>, integrated with the People Team.</p></div>
+    </div>
+    <div class="below" style="grid-template-columns:1fr">
+      <div class="panel rv" style="--i:7">
         <div class="cap">New <a class="inl" href="https://starlingbank.atlassian.net/wiki/spaces/AO/pages/1074498188/The+Nest" target="_blank" rel="noopener"><strong>Confluence</strong></a> and webpage hubs covering</div>
         <div class="chips2"><span class="chip2 rv" style="--i:6">IVF</span><span class="chip2 rv" style="--i:7">Infertility</span><span class="chip2 rv" style="--i:8">Baby &amp; child loss</span><span class="chip2 rv" style="--i:9">Childless not by choice</span><span class="chip2 rv" style="--i:10">Parental leave returner toolkits</span></div>
       </div>
-      <div class="panel rv" style="--i:6"><p class="body2" style="font-weight:500">Established <strong>manager checklists</strong> and <strong>returner frameworks</strong>, integrated with the People Team.</p></div>
     </div>
   </div>
 </section>
@@ -535,15 +590,32 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
   <div class="inner">
     <div class="kicker rv">The Techno Club</div>
     <h2 class="rv xt" style="--i:1">Women in Tech, turned up</h2>
+    <div class="term rv" style="--i:2" aria-hidden="true"><span class="pr">$</span><span>women-in-tech</span><span class="fl">--turn-up</span><span class="cur"></span></div>
     <ul class="list" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
-      <li class="rv" style="--i:2">New Confluence space: <a class="link" href="https://starlingbank.atlassian.net/wiki/spaces/WIT/overview" target="_blank" rel="noopener">Women in Tech</a></li>
-      <li class="rv" style="--i:3">Responsible AI group launched in #tech-sustainable-ai-use</li>
-      <li class="rv" style="--i:4">Data Talks: 25+ technical speaker sessions across the data pipeline</li>
-      <li class="rv" style="--i:5">#no-silly-questions went bank-wide: <a class="link" href="https://starling.enterprise.slack.com/archives/C0AN73QB4Q5" target="_blank" rel="noopener">engineering</a>, <a class="link" href="https://starling.enterprise.slack.com/archives/C0B0FHJ4JGG" target="_blank" rel="noopener">security</a>, risk and <a class="link" href="https://starling.enterprise.slack.com/archives/C0ATJLPFD7F" target="_blank" rel="noopener">WPT</a></li>
-      <li class="rv" style="--i:6">WiT demos, Data Donut Time and coffee drop-ins in the London office</li>
-      <li class="rv" style="--i:7"><a class="link" href="https://drive.google.com/file/d/1dH1Lm0iWfyelG8O8m01PJct6zKjdwLdl/view" target="_blank" rel="noopener">WIT Social on 19 Nov</a> and the HuddleHive WIT Hackathon</li>
-      <li class="rv" style="--i:8">Primary school coding workshops with FutureCodeHers, plus STEM volunteering at the Science Museum</li>
-      <li class="rv" style="--i:9">WIT Book Club: 20 copies of 404: Women Not Found, sessions October to December</li>
+      <li class="rv ico" style="--i:2"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg></span><span class="tx">Active Slack home at <a class="link" href="https://starling.enterprise.slack.com/archives/C09GVEG0HT9" target="_blank" rel="noopener">#women-in-technology</a>, spanning Starling Bank and Engine</span></li>
+      <li class="rv ico" style="--i:3"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z M14 3v4h4 M10 12h5 M10 16h5"/></svg></span><span class="tx">New Confluence space: <a class="link" href="https://starlingbank.atlassian.net/wiki/spaces/WIT/overview" target="_blank" rel="noopener">Women in Tech</a></span></li>
+      <li class="rv ico" style="--i:4"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h11v6a5 5 0 0 1-5 5H10a5 5 0 0 1-5-5z M16 10h2a2 2 0 0 1 0 4h-2 M8 3v2 M12 3v2"/></svg></span><span class="tx">WiT demos, Data Donut Time and coffee drop-ins in the London office</span></li>
+      <li class="rv ico" style="--i:5"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6 M10 21h4 M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></span><span class="tx">#no-silly-questions went bank-wide: <a class="link" href="https://starling.enterprise.slack.com/archives/C0AN73QB4Q5" target="_blank" rel="noopener">engineering</a>, <a class="link" href="https://starling.enterprise.slack.com/archives/C0B0FHJ4JGG" target="_blank" rel="noopener">security</a>, <a class="link" href="https://starling.enterprise.slack.com/archives/C0AULNX4C9G" target="_blank" rel="noopener">risk</a> and <a class="link" href="https://starling.enterprise.slack.com/archives/C0ATJLPFD7F" target="_blank" rel="noopener">WPT</a></span></li>
+      <li class="rv ico" style="--i:6"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20v-8 M12 20V6 M18 20v-10 M3 20h18"/></svg></span><span class="tx">Data Talks: 25+ technical speaker sessions across the data pipeline</span></li>
+      <li class="rv ico" style="--i:7"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8h8v8H8z M9 3v3 M15 3v3 M9 18v3 M15 18v3 M3 9h3 M3 15h3 M18 9h3 M18 15h3"/></svg></span><span class="tx">Responsible AI group launched in #tech-sustainable-ai-use</span></li>
+    </ul>
+    <div class="tstats rv" style="--i:9"><div class="ts"><b>25+</b><span>Data Talks sessions across the data pipeline</span></div><div class="ts"><b>21</b><span>Unsung Women nominated for the Spotlight Series</span></div><div class="ts"><b>4</b><span>teams now in #no-silly-questions: engineering, security, risk and WPT</span></div></div>
+  </div>
+</section>
+
+<!-- 7b learn build connect -->
+<section class="p tech" data-name="Learn, build, connect">
+  <div class="orb" data-s="-.05" style="width:min(44vw,480px);aspect-ratio:1;background:var(--n);left:-14vw;bottom:-18vw"></div>
+  <div class="inner">
+    <div class="kicker rv">The Techno Club</div>
+    <h2 class="rv xt" style="--i:1">Learn, build, connect</h2>
+    <div class="term rv" style="--i:2" aria-hidden="true"><span class="pr">$</span><span>learn</span><span class="fl">--build --connect</span><span class="cur"></span></div>
+    <ul class="list" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))">
+      <li class="rv ico" style="--i:2"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M10 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6 M20 20v-2a4 4 0 0 0-3-3.9 M16 4.1a3 3 0 0 1 0 5.8"/></svg></span><span class="tx"><a class="link" href="https://drive.google.com/file/d/1dH1Lm0iWfyelG8O8m01PJct6zKjdwLdl/view" target="_blank" rel="noopener">WIT Social on 19 Nov</a>: held at 199 Bishopsgate and online, with 11 organizers, 7 presenters and overwhelming praise from the community</span></li>
+      <li class="rv ico" style="--i:3"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-5 4 5 4 M16 8l5 4-5 4 M14 5l-4 14"/></svg></span><span class="tx">HuddleHive WIT Hackathon: Starling-sponsored, with a team of 4 competing and documenting their build, plus a responsible AI workshop that attendees loved</span></li>
+      <li class="rv ico" style="--i:4"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span><span class="tx">Volunteering: primary school coding workshops and careers fair with FutureCodeHers, litter picking at Spitalfields City Farm, STEM at the Science Museum</span></li>
+      <li class="rv ico" style="--i:5"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z M4 19a2 2 0 0 1 2-2h13"/></svg></span><span class="tx">WIT Book Club: 20 copies acquired of 404: Women Not Found, sessions October to December</span></li>
+      <li class="rv ico" style="--i:6"><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18v15H3z M3 10h18 M8 3v4 M16 3v4"/></svg></span><span class="tx">External events we joined: &ldquo;We Need To Walk&rdquo;, &ldquo;Future-proofing your career in the age of AI &amp; Data&rdquo;, &ldquo;Closing The Gap: Women, Work and AI Adoption&rdquo; and &ldquo;Unfiltered&rdquo;</span></li>
     </ul>
   </div>
 </section>
@@ -563,23 +635,26 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
       <div class="rv wipe" style="--i:6;width:50%;background:var(--p);color:var(--w)">50% women</div>
       <div class="rv wipe" style="--i:7;width:50%;background:var(--n);color:var(--w)">50% men</div>
     </div>
-    <p class="lead rv" style="--i:8;max-width:none">Starling is ahead of industry peers on closing the gender pay gap. Next up: granular pay data by level and department, and targeted mentoring for mid-level women moving into senior roles.</p>
+    <p class="lead rv" style="--i:8;max-width:none">Highlighted closing gender pay gap achievements, with Starling positioned ahead of industry peers. Next up: granular pay data by level and department, and targeted mentoring for mid-level women moving into senior roles.</p>
   </div>
 </section>
 
 <!-- 9 spotlight -->
 <section class="p" data-name="Spotlight">
   <div class="orb" data-s=".05" style="width:min(50vw,560px);aspect-ratio:1;background:var(--l);right:-14vw;bottom:-14vw"></div>
+  <svg class="starfield" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g transform="translate(30 803)"><g class="spk" style="animation-delay:0.87s;animation-duration:3.5s"><path transform="scale(18)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(484 662)"><g class="spk" style="animation-delay:2.27s;animation-duration:3.7s"><path transform="scale(17)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#FFFFFF"/></g></g><g transform="translate(1157 233)"><g class="spk" style="animation-delay:1.12s;animation-duration:2.9s"><path transform="scale(17)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#FFFFFF"/></g></g><g transform="translate(974 423)"><g class="spk" style="animation-delay:2.77s;animation-duration:3.5s"><path transform="scale(9)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#FFFFFF"/></g></g><g transform="translate(918 515)"><g class="spk" style="animation-delay:2.74s;animation-duration:3.3s"><path transform="scale(13)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#FFFFFF"/></g></g><g transform="translate(1323 498)"><g class="spk" style="animation-delay:2.19s;animation-duration:3.2s"><path transform="scale(8)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#FFFFFF"/></g></g><g transform="translate(1284 76)"><g class="spk" style="animation-delay:1.10s;animation-duration:4.1s"><path transform="scale(17)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(877 226)"><g class="spk" style="animation-delay:2.72s;animation-duration:3.7s"><path transform="scale(20)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#FFFFFF"/></g></g><g transform="translate(1327 363)"><g class="spk" style="animation-delay:2.12s;animation-duration:3.3s"><path transform="scale(16)" d="M0,-1 Q.14,-.14 1,0 Q.14,.14 0,1 Q-.14,.14 -1,0 Q-.14,-.14 0,-1Z" fill="#EDCEFC"/></g></g><g transform="translate(183 718)"><circle class="spk" style="animation-delay:0.23s;animation-duration:3.2s" r="2.1" fill="#EDCEFC"/></g><g transform="translate(1405 215)"><circle class="spk" style="animation-delay:1.90s;animation-duration:3.5s" r="2.9" fill="#EDCEFC"/></g><g transform="translate(135 31)"><circle class="spk" style="animation-delay:1.85s;animation-duration:3.9s" r="2.7" fill="#EDCEFC"/></g><g transform="translate(979 230)"><circle class="spk" style="animation-delay:2.65s;animation-duration:3.4s" r="3.3" fill="#EDCEFC"/></g><g transform="translate(909 805)"><circle class="spk" style="animation-delay:0.06s;animation-duration:3.2s" r="3.5" fill="#FFFFFF"/></g><g transform="translate(997 630)"><circle class="spk" style="animation-delay:1.49s;animation-duration:3.1s" r="3.4" fill="#EDCEFC"/></g><g transform="translate(1086 382)"><circle class="spk" style="animation-delay:0.74s;animation-duration:4.1s" r="2.6" fill="#FFFFFF"/></g><g transform="translate(1297 198)"><circle class="spk" style="animation-delay:1.94s;animation-duration:3.6s" r="2.8" fill="#EDCEFC"/></g><g transform="translate(1066 52)"><circle class="spk" style="animation-delay:0.90s;animation-duration:3.2s" r="3.1" fill="#FFFFFF"/></g><g transform="translate(1082 535)"><circle class="spk" style="animation-delay:2.17s;animation-duration:3.0s" r="2.2" fill="#FFFFFF"/></g><g transform="translate(240 807)"><circle class="spk" style="animation-delay:1.53s;animation-duration:3.3s" r="2.9" fill="#EDCEFC"/></g><g transform="translate(1401 93)"><circle class="spk" style="animation-delay:1.24s;animation-duration:3.0s" r="2.0" fill="#EDCEFC"/></g><g transform="translate(353 806)"><circle class="spk" style="animation-delay:2.33s;animation-duration:3.5s" r="3.3" fill="#FFFFFF"/></g></svg>
+  <div class="beam" aria-hidden="true"></div>
+  <span class="shoot" style="left:8%;top:70%;animation-delay:0s"></span><span class="shoot" style="left:40%;top:15%;animation-delay:2.3s"></span><span class="shoot" style="left:62%;top:45%;animation-delay:4.6s"></span>
   <div class="inner">
     <div class="kicker rv">Year 2 Spotlight Series</div>
     <h2 class="rv" style="--i:1">Meet the trailblazers</h2>
-    <p class="lead rv" style="--i:2">Launched on Ada Lovelace Day (13 Oct) after 21 nominations.</p>
+    <p class="lead rv" style="--i:2;max-width:none">Launched on Ada Lovelace Day (13 Oct) after 21 nominations.</p>
     <div class="chips">
-      <div class="chip rv" style="--i:3">Kirsten Barker <em>&middot; Analytics Engineer</em></div>
-      <div class="chip rv" style="--i:4">Kari Harding <em>&middot; Technical Risk &amp; Control Manager</em></div>
-      <div class="chip rv" style="--i:5">Issy Szemeti</div>
-      <div class="chip rv" style="--i:6">Chloe Jordan</div>
-      <div class="chip rv" style="--i:7">Anuradha Hall</div>
+      <div class="chip rv" style="--i:3">Kirsten Barker <em>&middot; Analytics Engineer &middot; 14 Oct</em></div>
+      <div class="chip rv" style="--i:4">Kari Harding <em>&middot; Technical Risk &amp; Control Manager &middot; 21 Oct</em></div>
+      <div class="chip rv" style="--i:5">Issy Szemeti <em>&middot; Software Engineer &middot; 29 Oct</em></div>
+      <div class="chip rv" style="--i:6">Chloe Jordan <em>&middot; Senior Technology Risk Analyst &middot; 11 Nov</em></div>
+      <div class="chip rv" style="--i:7">Anuradha Hall <em>&middot; Data Scientist &middot; 18 Nov</em></div>
     </div>
   </div>
 </section>
@@ -733,7 +808,7 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
   // ---- Main stage: points appear one by one, centre stage ----
   (function(){
     var sec=document.getElementById('recog');if(!sec)return;
-    var pts=[['Winner','TechWomen100 Awards 2026: Company Award for Best Employee Network.'],['Finalist','European Diversity Awards 2026: Outstanding Women\u2019s Network.'],['Fireside chat','Board Chair Colin Bell hosted Monica Risam for an all-bank talk on active allyship and network investment.'],['Always-open collabs','<a class="link" href="https://starling.enterprise.slack.com/archives/C015LV7SMMW" target="_blank" rel="noopener">#embrace</a> Black History Month interviews and <a class="link" href="https://starling.enterprise.slack.com/archives/C02EUPNJU9J" target="_blank" rel="noopener">#mental-health-positive</a> Movember podcasts.']];
+    var pts=[["Winner","<img class=\"trophy\" src=\"assets/trophy.png\" alt=\"\"><span class=\"ev\">TechWomen100 Awards 2026</span>Company Award for <span class=\"hl\">Best Employee Network</span>, recognizing our exceptional impact, community dedication, and leadership in driving gender equity across Starling Group."],["Finalist","<span class=\"ev\">European Diversity Awards 2026</span>Selected as a Finalist for <span class=\"hl\">Outstanding Women\u2019s Network 2026</span>."],["Fireside chat","Board Chair <span class=\"hl\">Colin Bell</span> hosted an all-bank fireside talk with <span class=\"hl\">Monica Risam</span> on <span class=\"hl\">active allyship</span> and <span class=\"hl\">network investment</span>."],["Always-open collabs","<img class=\"mo\" src=\"assets/movember.png\" alt=\"\"><span class=\"ln\"><a class=\"link\" href=\"https://starling.enterprise.slack.com/archives/C015LV7SMMW\" target=\"_blank\" rel=\"noopener\">#embrace</a>: Black History Month <span class=\"hl\">spotlight interviews</span> celebrating hidden female community heroes</span><span class=\"ln\"><a class=\"link\" href=\"https://starling.enterprise.slack.com/archives/C02EUPNJU9J\" target=\"_blank\" rel=\"noopener\">#mental-health-positive</a>: joint <span class=\"hl\">Movember podcasts</span> on mental health &amp; allyship</span>"]];
     var card=document.getElementById('scard'),T=document.getElementById('scT'),P=document.getElementById('scP'),btn=document.getElementById('snext'),dots=[].slice.call(document.querySelectorAll('#sdots i')),idx=-1;
     function show(i){
       T.textContent=pts[i][0];P.innerHTML=pts[i][1];sec.classList.add('lit','started');
@@ -756,7 +831,7 @@ a.link{font-weight:800;text-decoration:underline;text-underline-offset:4px}
   })();
   // ---- Looking ahead: road stops ----
   (function(){
-    var D=[['A month-long IWD under the theme \u201cProgress Parity: How Much Longer?\u201d',[]],['Back in March, so complete your current programme by then.',[]],['Football parity campaigns and IWD technical hackathons.',[]],['Scoping support for:',['Codebar','Coding Black Females','She Bytes Back','Empower Women in Tech','Women in Data','Next Tech Girls','FutureCodeHers']],['Our internal review, inspired by the 2025 Lovelace report on the progression of women in tech, is underway. A survey will launch in Q1, followed by our findings and next actions by mid-year.',[]]];
+    var D=[['A month-long IWD under the theme \u201cProgress Parity: How Much Longer?\u201d',[]],['We\u2019ll be back in March for another round! Make sure to complete your current programmes by then.',[]],['Football parity campaigns and IWD technical hackathons.',[]],['Scoping support for:',['Codebar','Coding Black Females','She Bytes Back','Empower Women in Tech','Women in Data','Next Tech Girls','FutureCodeHers']],['Our internal review, inspired by the 2025 Lovelace report on the progression of women in tech, is underway. A survey will launch in Q1, followed by our findings and next actions by mid-year.',[]]];
     var stops=[].slice.call(document.querySelectorAll('.stop')),P=document.getElementById('detP'),C=document.getElementById('detC'),box=P&&P.parentNode,timer;
     if(!P)return;
     function pick(i){
